@@ -1,0 +1,19 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "198",
+          "titleSlug": "house-robber",
+          "title": "House Robber",
+          "difficulty": "Medium",
+          "tags": [
+            {
+              "name": "dynamic_programming"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

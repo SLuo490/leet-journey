@@ -1,0 +1,22 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "50",
+          "titleSlug": "powx-n",
+          "title": "Pow(x, n)",
+          "difficulty": "Medium",
+          "tags": [
+            {
+              "name": "math"
+            },
+            {
+              "name": "recursion"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

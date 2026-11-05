@@ -1,0 +1,22 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "70",
+          "titleSlug": "climbing-stairs",
+          "title": "Climbing Stairs",
+          "difficulty": "Easy",
+          "tags": [
+            {
+              "name": "math"
+            },
+            {
+              "name": "dynamic_programming"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

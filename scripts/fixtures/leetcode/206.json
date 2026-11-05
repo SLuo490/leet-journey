@@ -1,0 +1,19 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "206",
+          "titleSlug": "reverse-linked-list",
+          "title": "Reverse Linked List",
+          "difficulty": "Easy",
+          "tags": [
+            {
+              "name": "linked_list"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "42",
+          "titleSlug": "trapping-rain-water",
+          "title": "Trapping Rain Water",
+          "difficulty": "Hard",
+          "tags": [
+            {
+              "name": "array"
+            },
+            {
+              "name": "two_pointers"
+            },
+            {
+              "name": "stack"
+            },
+            {
+              "name": "prefix_sum"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

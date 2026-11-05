@@ -1,0 +1,22 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "141",
+          "titleSlug": "linked-list-cycle",
+          "title": "Linked List Cycle",
+          "difficulty": "Easy",
+          "tags": [
+            {
+              "name": "linked_list"
+            },
+            {
+              "name": "two_pointers"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

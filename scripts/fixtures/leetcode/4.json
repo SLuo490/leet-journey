@@ -1,0 +1,25 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "4",
+          "titleSlug": "median-of-two-sorted-arrays",
+          "title": "Median of Two Sorted Arrays",
+          "difficulty": "Hard",
+          "tags": [
+            {
+              "name": "array"
+            },
+            {
+              "name": "two_pointers"
+            },
+            {
+              "name": "binary_search"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

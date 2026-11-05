@@ -1,0 +1,25 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "303",
+          "titleSlug": "range-sum-query-immutable",
+          "title": "Range Sum Query - Immutable",
+          "difficulty": "Easy",
+          "tags": [
+            {
+              "name": "array"
+            },
+            {
+              "name": "design"
+            },
+            {
+              "name": "prefix_sum"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

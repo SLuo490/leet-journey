@@ -1,0 +1,25 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "98",
+          "titleSlug": "validate-binary-search-tree",
+          "title": "Validate Binary Search Tree",
+          "difficulty": "Medium",
+          "tags": [
+            {
+              "name": "tree"
+            },
+            {
+              "name": "binary_tree"
+            },
+            {
+              "name": "depth_first_search"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

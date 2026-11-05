@@ -1,0 +1,22 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "20",
+          "titleSlug": "valid-parentheses",
+          "title": "Valid Parentheses",
+          "difficulty": "Easy",
+          "tags": [
+            {
+              "name": "string"
+            },
+            {
+              "name": "stack"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

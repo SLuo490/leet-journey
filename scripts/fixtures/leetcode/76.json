@@ -1,0 +1,25 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "76",
+          "titleSlug": "minimum-window-substring",
+          "title": "Minimum Window Substring",
+          "difficulty": "Hard",
+          "tags": [
+            {
+              "name": "hash_table"
+            },
+            {
+              "name": "two_pointers"
+            },
+            {
+              "name": "sliding_window"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

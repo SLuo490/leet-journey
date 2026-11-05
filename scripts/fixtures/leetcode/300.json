@@ -1,0 +1,25 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "300",
+          "titleSlug": "longest-increasing-subsequence",
+          "title": "Longest Increasing Subsequence",
+          "difficulty": "Medium",
+          "tags": [
+            {
+              "name": "array"
+            },
+            {
+              "name": "binary_search"
+            },
+            {
+              "name": "dynamic_programming"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

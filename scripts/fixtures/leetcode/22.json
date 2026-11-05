@@ -1,0 +1,25 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "22",
+          "titleSlug": "generate-parentheses",
+          "title": "Generate Parentheses",
+          "difficulty": "Medium",
+          "tags": [
+            {
+              "name": "string"
+            },
+            {
+              "name": "dynamic_programming"
+            },
+            {
+              "name": "backtracking"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

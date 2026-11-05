@@ -1,0 +1,19 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "6",
+          "titleSlug": "zigzag-conversion",
+          "title": "Zigzag Conversion",
+          "difficulty": "Medium",
+          "tags": [
+            {
+              "name": "string"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

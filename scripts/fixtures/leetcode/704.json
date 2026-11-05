@@ -1,0 +1,22 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "704",
+          "titleSlug": "binary-search",
+          "title": "Binary Search",
+          "difficulty": "Easy",
+          "tags": [
+            {
+              "name": "array"
+            },
+            {
+              "name": "binary_search"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

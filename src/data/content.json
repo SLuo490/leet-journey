@@ -1,0 +1,482 @@
+{
+  "version": "2026-11-02-cb22fa5b",
+  "topics": [
+    {
+      "id": "arrays-hashing",
+      "name": "Arrays & Hashing",
+      "pedagogicalOrder": 1,
+      "prerequisites": [],
+      "description": "Index math, hash maps/sets for O(1) lookups — the workhorse of interview coding."
+    },
+    {
+      "id": "strings",
+      "name": "Strings",
+      "pedagogicalOrder": 2,
+      "prerequisites": [],
+      "description": "Character arrays, building and transforming strings."
+    },
+    {
+      "id": "two-pointers",
+      "name": "Two Pointers",
+      "pedagogicalOrder": 3,
+      "prerequisites": ["arrays-hashing"],
+      "description": "Opposite/same-direction pointers to shrink search space in O(n)."
+    },
+    {
+      "id": "sliding-window",
+      "name": "Sliding Window",
+      "pedagogicalOrder": 4,
+      "prerequisites": ["two-pointers"],
+      "description": "Variable-length windows over contiguous subarrays/strings."
+    },
+    {
+      "id": "prefix-sum",
+      "name": "Prefix Sum",
+      "pedagogicalOrder": 5,
+      "prerequisites": ["arrays-hashing"],
+      "description": "Cumulative sums to answer range queries in O(1)."
+    },
+    {
+      "id": "stacks-queues",
+      "name": "Stacks & Queues",
+      "pedagogicalOrder": 6,
+      "prerequisites": [],
+      "description": "LIFO/FIFO structures and monotonic stacks."
+    },
+    {
+      "id": "linked-lists",
+      "name": "Linked Lists",
+      "pedagogicalOrder": 7,
+      "prerequisites": [],
+      "description": "Pointer surgery: reversal, cycles, fast/slow pointers."
+    },
+    {
+      "id": "binary-search",
+      "name": "Binary Search",
+      "pedagogicalOrder": 8,
+      "prerequisites": [],
+      "description": "Halving search spaces — sorted arrays and beyond."
+    },
+    {
+      "id": "trees-bst",
+      "name": "Trees & BST",
+      "pedagogicalOrder": 9,
+      "prerequisites": [],
+      "description": "Traversal (DFS/BFS), BST invariants, tree construction."
+    },
+    {
+      "id": "heaps",
+      "name": "Heaps",
+      "pedagogicalOrder": 10,
+      "prerequisites": [],
+      "description": "Priority queues for top-k and running statistics."
+    },
+    {
+      "id": "backtracking",
+      "name": "Backtracking",
+      "pedagogicalOrder": 11,
+      "prerequisites": [],
+      "description": "Build candidates incrementally; prune and undo."
+    },
+    {
+      "id": "tries",
+      "name": "Tries",
+      "pedagogicalOrder": 12,
+      "prerequisites": ["strings"],
+      "description": "Prefix trees for string-set problems."
+    },
+    {
+      "id": "dp-fundamentals",
+      "name": "Dynamic Programming I",
+      "pedagogicalOrder": 13,
+      "prerequisites": [],
+      "description": "1D/2D DP: optimal substructure, memoization, tabulation."
+    },
+    {
+      "id": "dp-advanced",
+      "name": "Dynamic Programming II",
+      "pedagogicalOrder": 14,
+      "prerequisites": ["dp-fundamentals"],
+      "description": "Sequences, intervals, state compression, DP + other structures."
+    },
+    {
+      "id": "graphs",
+      "name": "Graphs",
+      "pedagogicalOrder": 15,
+      "prerequisites": [],
+      "description": "Adjacency lists, traversal, topological order, shortest paths."
+    },
+    {
+      "id": "union-find",
+      "name": "Union-Find",
+      "pedagogicalOrder": 16,
+      "prerequisites": ["graphs"],
+      "description": "Connected components with near-constant unions."
+    },
+    {
+      "id": "intervals",
+      "name": "Intervals",
+      "pedagogicalOrder": 17,
+      "prerequisites": [],
+      "description": "Sweep-line and greedy ordering over ranges."
+    },
+    {
+      "id": "bits",
+      "name": "Bit Manipulation",
+      "pedagogicalOrder": 18,
+      "prerequisites": [],
+      "description": "Masks, XOR tricks, binary representation."
+    },
+    {
+      "id": "math",
+      "name": "Math",
+      "pedagogicalOrder": 19,
+      "prerequisites": [],
+      "description": "Number theory, combinatorics, arithmetic patterns."
+    },
+    {
+      "id": "misc-advanced",
+      "name": "Misc & Advanced",
+      "pedagogicalOrder": 20,
+      "prerequisites": [],
+      "description": "Simulation, game theory, design problems — everything else."
+    }
+  ],
+  "problems": [
+    {
+      "id": 1,
+      "slug": "two-sum",
+      "title": "Two Sum",
+      "difficulty": "Easy",
+      "topics": ["arrays-hashing"],
+      "primaryTopic": "arrays-hashing",
+      "url": "https://leetcode.com/problems/two-sum/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 3,
+      "slug": "longest-substring-without-repeating-characters",
+      "title": "Longest Substring Without Repeating Characters",
+      "difficulty": "Medium",
+      "topics": ["arrays-hashing", "strings", "sliding-window"],
+      "primaryTopic": "sliding-window",
+      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 4,
+      "slug": "median-of-two-sorted-arrays",
+      "title": "Median of Two Sorted Arrays",
+      "difficulty": "Hard",
+      "topics": ["arrays-hashing", "two-pointers", "binary-search"],
+      "primaryTopic": "binary-search",
+      "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 6,
+      "slug": "zigzag-conversion",
+      "title": "Zigzag Conversion",
+      "difficulty": "Medium",
+      "topics": ["strings"],
+      "primaryTopic": "strings",
+      "url": "https://leetcode.com/problems/zigzag-conversion/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 20,
+      "slug": "valid-parentheses",
+      "title": "Valid Parentheses",
+      "difficulty": "Easy",
+      "topics": ["strings", "stacks-queues"],
+      "primaryTopic": "stacks-queues",
+      "url": "https://leetcode.com/problems/valid-parentheses/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 22,
+      "slug": "generate-parentheses",
+      "title": "Generate Parentheses",
+      "difficulty": "Medium",
+      "topics": ["strings", "backtracking", "dp-fundamentals"],
+      "primaryTopic": "strings",
+      "url": "https://leetcode.com/problems/generate-parentheses/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 42,
+      "slug": "trapping-rain-water",
+      "title": "Trapping Rain Water",
+      "difficulty": "Hard",
+      "topics": [
+        "arrays-hashing",
+        "two-pointers",
+        "prefix-sum",
+        "stacks-queues"
+      ],
+      "primaryTopic": "two-pointers",
+      "url": "https://leetcode.com/problems/trapping-rain-water/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 49,
+      "slug": "group-anagrams",
+      "title": "Group Anagrams",
+      "difficulty": "Medium",
+      "topics": ["arrays-hashing"],
+      "primaryTopic": "arrays-hashing",
+      "url": "https://leetcode.com/problems/group-anagrams/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 50,
+      "slug": "powx-n",
+      "title": "Pow(x, n)",
+      "difficulty": "Medium",
+      "topics": ["math"],
+      "primaryTopic": "math",
+      "url": "https://leetcode.com/problems/powx-n/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 56,
+      "slug": "merge-intervals",
+      "title": "Merge Intervals",
+      "difficulty": "Medium",
+      "topics": ["arrays-hashing", "intervals"],
+      "primaryTopic": "intervals",
+      "url": "https://leetcode.com/problems/merge-intervals/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 70,
+      "slug": "climbing-stairs",
+      "title": "Climbing Stairs",
+      "difficulty": "Easy",
+      "topics": ["dp-fundamentals", "math"],
+      "primaryTopic": "dp-fundamentals",
+      "url": "https://leetcode.com/problems/climbing-stairs/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 76,
+      "slug": "minimum-window-substring",
+      "title": "Minimum Window Substring",
+      "difficulty": "Hard",
+      "topics": ["arrays-hashing", "two-pointers", "sliding-window"],
+      "primaryTopic": "sliding-window",
+      "url": "https://leetcode.com/problems/minimum-window-substring/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 98,
+      "slug": "validate-binary-search-tree",
+      "title": "Validate Binary Search Tree",
+      "difficulty": "Medium",
+      "topics": ["trees-bst", "graphs"],
+      "primaryTopic": "trees-bst",
+      "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 125,
+      "slug": "valid-palindrome",
+      "title": "Valid Palindrome",
+      "difficulty": "Easy",
+      "topics": ["strings", "two-pointers"],
+      "primaryTopic": "strings",
+      "url": "https://leetcode.com/problems/valid-palindrome/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 128,
+      "slug": "longest-consecutive-sequence",
+      "title": "Longest Consecutive Sequence",
+      "difficulty": "Hard",
+      "topics": ["arrays-hashing", "union-find"],
+      "primaryTopic": "arrays-hashing",
+      "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 141,
+      "slug": "linked-list-cycle",
+      "title": "Linked List Cycle",
+      "difficulty": "Easy",
+      "topics": ["two-pointers", "linked-lists"],
+      "primaryTopic": "linked-lists",
+      "url": "https://leetcode.com/problems/linked-list-cycle/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 155,
+      "slug": "min-stack",
+      "title": "Min Stack",
+      "difficulty": "Medium",
+      "topics": ["stacks-queues"],
+      "primaryTopic": "stacks-queues",
+      "url": "https://leetcode.com/problems/min-stack/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 167,
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "difficulty": "Medium",
+      "topics": ["arrays-hashing", "two-pointers", "binary-search"],
+      "primaryTopic": "two-pointers",
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 191,
+      "slug": "number-of-1-bits",
+      "title": "Number of 1 Bits",
+      "difficulty": "Easy",
+      "topics": ["bits"],
+      "primaryTopic": "bits",
+      "url": "https://leetcode.com/problems/number-of-1-bits/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 198,
+      "slug": "house-robber",
+      "title": "House Robber",
+      "difficulty": "Medium",
+      "topics": ["dp-fundamentals"],
+      "primaryTopic": "dp-fundamentals",
+      "url": "https://leetcode.com/problems/house-robber/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 206,
+      "slug": "reverse-linked-list",
+      "title": "Reverse Linked List",
+      "difficulty": "Easy",
+      "topics": ["linked-lists"],
+      "primaryTopic": "linked-lists",
+      "url": "https://leetcode.com/problems/reverse-linked-list/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 207,
+      "slug": "course-schedule",
+      "title": "Course Schedule",
+      "difficulty": "Medium",
+      "topics": ["arrays-hashing", "graphs"],
+      "primaryTopic": "graphs",
+      "url": "https://leetcode.com/problems/course-schedule/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 215,
+      "slug": "kth-largest-element-in-an-array",
+      "title": "Kth Largest Element in an Array",
+      "difficulty": "Medium",
+      "topics": ["arrays-hashing", "heaps"],
+      "primaryTopic": "heaps",
+      "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 226,
+      "slug": "invert-binary-tree",
+      "title": "Invert Binary Tree",
+      "difficulty": "Easy",
+      "topics": ["trees-bst", "graphs"],
+      "primaryTopic": "trees-bst",
+      "url": "https://leetcode.com/problems/invert-binary-tree/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 238,
+      "slug": "product-of-array-except-self",
+      "title": "Product of Array Except Self",
+      "difficulty": "Medium",
+      "topics": ["arrays-hashing", "prefix-sum"],
+      "primaryTopic": "prefix-sum",
+      "url": "https://leetcode.com/problems/product-of-array-except-self/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 242,
+      "slug": "valid-anagram",
+      "title": "Valid Anagram",
+      "difficulty": "Easy",
+      "topics": ["arrays-hashing"],
+      "primaryTopic": "arrays-hashing",
+      "url": "https://leetcode.com/problems/valid-anagram/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 300,
+      "slug": "longest-increasing-subsequence",
+      "title": "Longest Increasing Subsequence",
+      "difficulty": "Medium",
+      "topics": ["arrays-hashing", "binary-search", "dp-fundamentals"],
+      "primaryTopic": "dp-advanced",
+      "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 303,
+      "slug": "range-sum-query-immutable",
+      "title": "Range Sum Query - Immutable",
+      "difficulty": "Easy",
+      "topics": ["arrays-hashing", "prefix-sum"],
+      "primaryTopic": "prefix-sum",
+      "url": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 703,
+      "slug": "kth-largest-element-in-a-stream",
+      "title": "Kth Largest Element in a Stream",
+      "difficulty": "Medium",
+      "topics": ["arrays-hashing", "heaps"],
+      "primaryTopic": "heaps",
+      "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+      "hints": [],
+      "solution": null
+    },
+    {
+      "id": 704,
+      "slug": "binary-search",
+      "title": "Binary Search",
+      "difficulty": "Easy",
+      "topics": ["arrays-hashing", "binary-search"],
+      "primaryTopic": "binary-search",
+      "url": "https://leetcode.com/problems/binary-search/",
+      "hints": [],
+      "solution": null
+    }
+  ]
+}

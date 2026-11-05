@@ -1,0 +1,239 @@
+{
+  "topics": [
+    {
+      "id": "arrays-hashing",
+      "name": "Arrays & Hashing",
+      "pedagogicalOrder": 1,
+      "prerequisites": [],
+      "description": "Index math, hash maps/sets for O(1) lookups — the workhorse of interview coding."
+    },
+    {
+      "id": "strings",
+      "name": "Strings",
+      "pedagogicalOrder": 2,
+      "prerequisites": [],
+      "description": "Character arrays, building and transforming strings."
+    },
+    {
+      "id": "two-pointers",
+      "name": "Two Pointers",
+      "pedagogicalOrder": 3,
+      "prerequisites": ["arrays-hashing"],
+      "description": "Opposite/same-direction pointers to shrink search space in O(n)."
+    },
+    {
+      "id": "sliding-window",
+      "name": "Sliding Window",
+      "pedagogicalOrder": 4,
+      "prerequisites": ["two-pointers"],
+      "description": "Variable-length windows over contiguous subarrays/strings."
+    },
+    {
+      "id": "prefix-sum",
+      "name": "Prefix Sum",
+      "pedagogicalOrder": 5,
+      "prerequisites": ["arrays-hashing"],
+      "description": "Cumulative sums to answer range queries in O(1)."
+    },
+    {
+      "id": "stacks-queues",
+      "name": "Stacks & Queues",
+      "pedagogicalOrder": 6,
+      "prerequisites": [],
+      "description": "LIFO/FIFO structures and monotonic stacks."
+    },
+    {
+      "id": "linked-lists",
+      "name": "Linked Lists",
+      "pedagogicalOrder": 7,
+      "prerequisites": [],
+      "description": "Pointer surgery: reversal, cycles, fast/slow pointers."
+    },
+    {
+      "id": "binary-search",
+      "name": "Binary Search",
+      "pedagogicalOrder": 8,
+      "prerequisites": [],
+      "description": "Halving search spaces — sorted arrays and beyond."
+    },
+    {
+      "id": "trees-bst",
+      "name": "Trees & BST",
+      "pedagogicalOrder": 9,
+      "prerequisites": [],
+      "description": "Traversal (DFS/BFS), BST invariants, tree construction."
+    },
+    {
+      "id": "heaps",
+      "name": "Heaps",
+      "pedagogicalOrder": 10,
+      "prerequisites": [],
+      "description": "Priority queues for top-k and running statistics."
+    },
+    {
+      "id": "backtracking",
+      "name": "Backtracking",
+      "pedagogicalOrder": 11,
+      "prerequisites": [],
+      "description": "Build candidates incrementally; prune and undo."
+    },
+    {
+      "id": "tries",
+      "name": "Tries",
+      "pedagogicalOrder": 12,
+      "prerequisites": ["strings"],
+      "description": "Prefix trees for string-set problems."
+    },
+    {
+      "id": "dp-fundamentals",
+      "name": "Dynamic Programming I",
+      "pedagogicalOrder": 13,
+      "prerequisites": [],
+      "description": "1D/2D DP: optimal substructure, memoization, tabulation."
+    },
+    {
+      "id": "dp-advanced",
+      "name": "Dynamic Programming II",
+      "pedagogicalOrder": 14,
+      "prerequisites": ["dp-fundamentals"],
+      "description": "Sequences, intervals, state compression, DP + other structures."
+    },
+    {
+      "id": "graphs",
+      "name": "Graphs",
+      "pedagogicalOrder": 15,
+      "prerequisites": [],
+      "description": "Adjacency lists, traversal, topological order, shortest paths."
+    },
+    {
+      "id": "union-find",
+      "name": "Union-Find",
+      "pedagogicalOrder": 16,
+      "prerequisites": ["graphs"],
+      "description": "Connected components with near-constant unions."
+    },
+    {
+      "id": "intervals",
+      "name": "Intervals",
+      "pedagogicalOrder": 17,
+      "prerequisites": [],
+      "description": "Sweep-line and greedy ordering over ranges."
+    },
+    {
+      "id": "bits",
+      "name": "Bit Manipulation",
+      "pedagogicalOrder": 18,
+      "prerequisites": [],
+      "description": "Masks, XOR tricks, binary representation."
+    },
+    {
+      "id": "math",
+      "name": "Math",
+      "pedagogicalOrder": 19,
+      "prerequisites": [],
+      "description": "Number theory, combinatorics, arithmetic patterns."
+    },
+    {
+      "id": "misc-advanced",
+      "name": "Misc & Advanced",
+      "pedagogicalOrder": 20,
+      "prerequisites": [],
+      "description": "Simulation, game theory, design problems — everything else."
+    }
+  ],
+  "problems": [
+    {
+      "id": 1,
+      "note": "NeetCode 150 / Blind 75 — the canonical first problem."
+    },
+    { "id": 242, "note": "Frequency-counting intro (Grind 75)." },
+    { "id": 49, "note": "Hashing by signature — Grind 75." },
+    { "id": 128, "note": "Hard ramp for hashing; hashset expansion." },
+    { "id": 6, "note": "String indexing pattern (Grind 75)." },
+    { "id": 125, "note": "Two-pointer intro on strings (Grind 75)." },
+    {
+      "id": 167,
+      "note": "Two-pointer on sorted array (Grind 75).",
+      "primaryTopic": "two-pointers"
+    },
+    {
+      "id": 42,
+      "note": "Hard ramp for two pointers (NeetCode 150).",
+      "primaryTopic": "two-pointers"
+    },
+    {
+      "id": 3,
+      "note": "Canonical sliding window (Grind 75).",
+      "primaryTopic": "sliding-window"
+    },
+    {
+      "id": 76,
+      "note": "Hard ramp for sliding window (Grind 75).",
+      "primaryTopic": "sliding-window"
+    },
+    {
+      "id": 303,
+      "note": "Prefix sum intro (Grind 75).",
+      "primaryTopic": "prefix-sum"
+    },
+    {
+      "id": 238,
+      "note": "Prefix/suffix product — Grind 75.",
+      "primaryTopic": "prefix-sum"
+    },
+    {
+      "id": 20,
+      "note": "The canonical stack intro (Grind 75).",
+      "primaryTopic": "stacks-queues"
+    },
+    { "id": 155, "note": "Stack design problem (Grind 75)." },
+    { "id": 206, "note": "The canonical linked-list intro (Grind 75)." },
+    {
+      "id": 141,
+      "note": "Fast/slow pointers (Grind 75).",
+      "primaryTopic": "linked-lists"
+    },
+    {
+      "id": 704,
+      "note": "Binary search template (Grind 75).",
+      "primaryTopic": "binary-search"
+    },
+    {
+      "id": 4,
+      "note": "Hard binary search — the famous one (NeetCode 150).",
+      "primaryTopic": "binary-search"
+    },
+    { "id": 226, "note": "Recursion warmup on trees (Grind 75)." },
+    { "id": 98, "note": "BST invariant check (Grind 75)." },
+    {
+      "id": 215,
+      "note": "Heap / quickselect (Grind 75).",
+      "primaryTopic": "heaps"
+    },
+    {
+      "id": 703,
+      "note": "Running top-k with a heap (Grind 75).",
+      "primaryTopic": "heaps"
+    },
+    { "id": 191, "note": "Bit ops intro (Grind 75)." },
+    { "id": 50, "note": "Fast power — math + halving (Grind 75)." },
+    { "id": 70, "note": "DP warmup (Grind 75)." },
+    { "id": 198, "note": "Classic 1D DP (Grind 75)." },
+    {
+      "id": 300,
+      "note": "DP + binary search (NeetCode 150).",
+      "primaryTopic": "dp-advanced"
+    },
+    { "id": 22, "note": "Backtracking template (Grind 75)." },
+    {
+      "id": 207,
+      "note": "Topological sort intro (Grind 75).",
+      "primaryTopic": "graphs"
+    },
+    {
+      "id": 56,
+      "note": "Greedy interval merge (Grind 75).",
+      "primaryTopic": "intervals"
+    }
+  ]
+}

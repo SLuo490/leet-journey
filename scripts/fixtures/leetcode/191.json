@@ -1,0 +1,19 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "191",
+          "titleSlug": "number-of-1-bits",
+          "title": "Number of 1 Bits",
+          "difficulty": "Easy",
+          "tags": [
+            {
+              "name": "bit_manipulation"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

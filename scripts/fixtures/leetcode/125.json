@@ -1,0 +1,22 @@
+{
+  "data": {
+    "questionList": {
+      "questions": [
+        {
+          "questionFrontendId": "125",
+          "titleSlug": "valid-palindrome",
+          "title": "Valid Palindrome",
+          "difficulty": "Easy",
+          "tags": [
+            {
+              "name": "two_pointers"
+            },
+            {
+              "name": "string"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
