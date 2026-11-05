@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "226",
+  "titleSlug": "invert-binary-tree",
+  "questionTitle": "Invert Binary Tree",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree",
+      "translatedName": null
+    }
+  ]
+}

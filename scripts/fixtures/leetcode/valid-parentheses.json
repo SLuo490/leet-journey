@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "20",
+  "titleSlug": "valid-parentheses",
+  "questionTitle": "Valid Parentheses",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences",
+      "translatedName": null
+    }
+  ]
+}

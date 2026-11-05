@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "4",
+  "titleSlug": "median-of-two-sorted-arrays",
+  "questionTitle": "Median of Two Sorted Arrays",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer",
+      "translatedName": null
+    }
+  ]
+}

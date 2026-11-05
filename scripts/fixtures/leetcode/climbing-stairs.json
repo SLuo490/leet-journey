@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "70",
+  "titleSlug": "climbing-stairs",
+  "questionTitle": "Climbing Stairs",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Memoization",
+      "slug": "memoization",
+      "translatedName": null
+    }
+  ]
+}

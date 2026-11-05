@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "242",
+  "titleSlug": "valid-anagram",
+  "questionTitle": "Valid Anagram",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    }
+  ]
+}

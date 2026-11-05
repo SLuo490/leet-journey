@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "303",
+  "titleSlug": "range-sum-query-immutable",
+  "questionTitle": "Range Sum Query - Immutable",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum",
+      "translatedName": null
+    }
+  ]
+}

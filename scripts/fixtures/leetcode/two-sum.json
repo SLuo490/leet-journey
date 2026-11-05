@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "1",
+  "titleSlug": "two-sum",
+  "questionTitle": "Two Sum",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    }
+  ]
+}

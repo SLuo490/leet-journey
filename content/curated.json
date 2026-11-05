@@ -143,95 +143,99 @@
   ],
   "problems": [
     {
-      "id": 1,
+      "slug": "two-sum",
       "note": "NeetCode 150 / Blind 75 — the canonical first problem."
     },
-    { "id": 242, "note": "Frequency-counting intro (Grind 75)." },
-    { "id": 49, "note": "Hashing by signature — Grind 75." },
-    { "id": 128, "note": "Hard ramp for hashing; hashset expansion." },
-    { "id": 6, "note": "String indexing pattern (Grind 75)." },
-    { "id": 125, "note": "Two-pointer intro on strings (Grind 75)." },
+    { "slug": "valid-anagram", "note": "Frequency-counting intro (Grind 75)." },
+    { "slug": "group-anagrams", "note": "Hashing by signature — Grind 75." },
+    { "slug": "longest-consecutive-sequence", "note": "Hard ramp for hashing; hashset expansion." },
+    { "slug": "zigzag-conversion", "note": "String indexing pattern (Grind 75)." },
+    { "slug": "valid-palindrome", "note": "Two-pointer intro on strings (Grind 75)." },
     {
-      "id": 167,
+      "slug": "two-sum-ii-input-array-is-sorted",
       "note": "Two-pointer on sorted array (Grind 75).",
       "primaryTopic": "two-pointers"
     },
     {
-      "id": 42,
+      "slug": "trapping-rain-water",
       "note": "Hard ramp for two pointers (NeetCode 150).",
       "primaryTopic": "two-pointers"
     },
     {
-      "id": 3,
+      "slug": "longest-substring-without-repeating-characters",
       "note": "Canonical sliding window (Grind 75).",
       "primaryTopic": "sliding-window"
     },
     {
-      "id": 76,
+      "slug": "minimum-window-substring",
       "note": "Hard ramp for sliding window (Grind 75).",
       "primaryTopic": "sliding-window"
     },
     {
-      "id": 303,
+      "slug": "range-sum-query-immutable",
       "note": "Prefix sum intro (Grind 75).",
       "primaryTopic": "prefix-sum"
     },
     {
-      "id": 238,
+      "slug": "product-of-array-except-self",
       "note": "Prefix/suffix product — Grind 75.",
       "primaryTopic": "prefix-sum"
     },
     {
-      "id": 20,
+      "slug": "valid-parentheses",
       "note": "The canonical stack intro (Grind 75).",
       "primaryTopic": "stacks-queues"
     },
-    { "id": 155, "note": "Stack design problem (Grind 75)." },
-    { "id": 206, "note": "The canonical linked-list intro (Grind 75)." },
+    { "slug": "min-stack", "note": "Stack design problem (Grind 75)." },
+    { "slug": "reverse-linked-list", "note": "The canonical linked-list intro (Grind 75)." },
     {
-      "id": 141,
+      "slug": "linked-list-cycle",
       "note": "Fast/slow pointers (Grind 75).",
       "primaryTopic": "linked-lists"
     },
     {
-      "id": 704,
+      "slug": "binary-search",
       "note": "Binary search template (Grind 75).",
       "primaryTopic": "binary-search"
     },
     {
-      "id": 4,
+      "slug": "median-of-two-sorted-arrays",
       "note": "Hard binary search — the famous one (NeetCode 150).",
       "primaryTopic": "binary-search"
     },
-    { "id": 226, "note": "Recursion warmup on trees (Grind 75)." },
-    { "id": 98, "note": "BST invariant check (Grind 75)." },
+    { "slug": "invert-binary-tree", "note": "Recursion warmup on trees (Grind 75)." },
+    { "slug": "validate-binary-search-tree", "note": "BST invariant check (Grind 75)." },
     {
-      "id": 215,
+      "slug": "kth-largest-element-in-an-array",
       "note": "Heap / quickselect (Grind 75).",
       "primaryTopic": "heaps"
     },
     {
-      "id": 703,
+      "slug": "kth-largest-element-in-a-stream",
       "note": "Running top-k with a heap (Grind 75).",
       "primaryTopic": "heaps"
     },
-    { "id": 191, "note": "Bit ops intro (Grind 75)." },
-    { "id": 50, "note": "Fast power — math + halving (Grind 75)." },
-    { "id": 70, "note": "DP warmup (Grind 75)." },
-    { "id": 198, "note": "Classic 1D DP (Grind 75)." },
+    { "slug": "number-of-1-bits", "note": "Bit ops intro (Grind 75)." },
+    { "slug": "powx-n", "note": "Fast power — math + halving (Grind 75)." },
+    { "slug": "climbing-stairs", "note": "DP warmup (Grind 75)." },
     {
-      "id": 300,
+      "slug": "house-robber",
+      "note": "Classic 1D DP (Grind 75).",
+      "primaryTopic": "dp-fundamentals"
+    },
+    {
+      "slug": "longest-increasing-subsequence",
       "note": "DP + binary search (NeetCode 150).",
       "primaryTopic": "dp-advanced"
     },
-    { "id": 22, "note": "Backtracking template (Grind 75)." },
+    { "slug": "generate-parentheses", "note": "Backtracking template (Grind 75)." },
     {
-      "id": 207,
+      "slug": "course-schedule",
       "note": "Topological sort intro (Grind 75).",
       "primaryTopic": "graphs"
     },
     {
-      "id": 56,
+      "slug": "merge-intervals",
       "note": "Greedy interval merge (Grind 75).",
       "primaryTopic": "intervals"
     }

@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "98",
+  "titleSlug": "validate-binary-search-tree",
+  "questionTitle": "Validate Binary Search Tree",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree",
+      "translatedName": null
+    }
+  ]
+}

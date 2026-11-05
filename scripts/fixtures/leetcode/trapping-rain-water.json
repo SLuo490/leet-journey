@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "42",
+  "titleSlug": "trapping-rain-water",
+  "questionTitle": "Trapping Rain Water",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack",
+      "translatedName": null
+    }
+  ]
+}

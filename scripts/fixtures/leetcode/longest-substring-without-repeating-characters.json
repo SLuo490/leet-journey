@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "3",
+  "titleSlug": "longest-substring-without-repeating-characters",
+  "questionTitle": "Longest Substring Without Repeating Characters",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window",
+      "translatedName": null
+    }
+  ]
+}

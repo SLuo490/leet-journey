@@ -1,0 +1,13 @@
+{
+  "questionFrontendId": "6",
+  "titleSlug": "zigzag-conversion",
+  "questionTitle": "Zigzag Conversion",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    }
+  ]
+}

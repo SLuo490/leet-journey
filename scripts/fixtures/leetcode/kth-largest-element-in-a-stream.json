@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "703",
+  "titleSlug": "kth-largest-element-in-a-stream",
+  "questionTitle": "Kth Largest Element in a Stream",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree",
+      "translatedName": null
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree",
+      "translatedName": null
+    },
+    {
+      "name": "Data Stream",
+      "slug": "data-stream",
+      "translatedName": null
+    }
+  ]
+}

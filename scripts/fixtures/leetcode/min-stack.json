@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "155",
+  "titleSlug": "min-stack",
+  "questionTitle": "Min Stack",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    }
+  ]
+}

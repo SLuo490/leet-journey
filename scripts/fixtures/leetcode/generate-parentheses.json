@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "22",
+  "titleSlug": "generate-parentheses",
+  "questionTitle": "Generate Parentheses",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking",
+      "translatedName": null
+    },
+    {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences",
+      "translatedName": null
+    }
+  ]
+}

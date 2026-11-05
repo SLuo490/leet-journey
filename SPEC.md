@@ -41,7 +41,7 @@ every major topic, including Hard.
 ## 3. Architecture
 
 ```
-content/curated.json (repo, hand-maintained problem IDs + curation overrides)
+content/curated.json (repo, hand-maintained problem slugs + curation overrides)
         │  import script (dev-time: `npm run import`)
         ▼
 src/data/content.json (static, read-only input to the app)
@@ -83,11 +83,11 @@ interface Topic {
 }
 
 interface Problem {           // hydrated by the import script; read-only
-  id: number;                // LeetCode numeric id — the stable key
+  id: number;                // LeetCode numeric id — the stable key (from the API's questionFrontendId)
   slug: string;              // for the LeetCode URL
   title: string;
   difficulty: Difficulty;
-  topics: string[];          // mapped from LeetCode tags → our taxonomy
+  topics: string[];          // mapped from alfa-leetcode-api tags → our taxonomy
   primaryTopic: string;      // ordering topic (see §5.4)
   url: string;
   hints: string[];           // reserved — empty in v1
@@ -139,19 +139,22 @@ portability/backup mechanism (see §9).
 
 ## 5. Content Pipeline (dev-time)
 
-1. **Curated ID list** — `content/curated.json`: hand-maintained, reviewable in PRs.
-   Each entry: `{ id, primaryTopic? (override), note? }`. Seeded from the famous
+1. **Curated slug list** — `content/curated.json`: hand-maintained, reviewable in PRs.
+   Each entry: `{ slug, primaryTopic? (override), note? }`. Seeded from the famous
    frequency lists (NeetCode 150, Grind 75, Blind 75), then extended per-topic so every
    topic has a genuine Easy → Medium → Hard ramp. Expected final size: **~600–900
    problems** (hybrid curation: frequency-based core + coverage-based fill).
    **v1 ships with the seeded core** (the famous lists + initial per-topic ramps); the
    library grows toward full coverage via incremental PRs — curation work never blocks
    app development.
-2. **Import script** — `npm run import`: for each ID, fetches LeetCode metadata
-   (title, slug, difficulty, tags) via the unofficial endpoints; maps tags → our
-   ~20-topic taxonomy; writes `src/data/content.json` **atomically** (previous file
-   untouched on failure — the script fails loudly). All endpoint fragility is isolated
-   here, in a tool run deliberately.
+2. **Import script** — `npm run import`: for each slug, fetches LeetCode metadata
+   (numeric id, title, difficulty, tags) from the documented **alfa-leetcode-api** REST
+   service (a deliberate swap out of the fragile unofficial `leetcode.com/graphql`
+   endpoint); the numeric id comes from the API's `questionFrontendId` — the app's
+   stable key, so switching data sources never touches the app or user progress. Maps
+   tags → our ~20-topic taxonomy; writes `src/data/content.json` **atomically**
+   (previous file untouched on failure — the script fails loudly). All endpoint
+   fragility is isolated here, in a tool run deliberately.
 3. **Taxonomy:** ~20 topics in fixed pedagogical order (representative sequence:
    arrays & hashing → strings → two pointers → sliding window → prefix sum → stacks &
    queues → linked lists → binary search → trees/BST → heaps → backtracking → tries →
@@ -280,7 +283,7 @@ projection, a non-intrusive **banner** on the dashboard offers re-pace (§6.3).
 |---|---|---|---|
 | 1 | Artifact form | Web app + generator (B+D) | Roadmap as data lets generation and journey share one source of truth |
 | 2 | Mastery scope | Full mastery incl. Hard (~600–900 problems) | User's stated goal; 12+ month horizon accepted |
-| 3 | Content source | Import script → static JSON | Offline app; endpoint fragility isolated to a dev-time tool |
+| 3 | Content source | Import script (alfa-leetcode-api) → static JSON | Offline app; documented public API; fragility isolated to a dev-time tool |
 | 4 | Progress storage | Browser-only + export/import | No backend/accounts for a one-desk learning tool; backup is first-class |
 | 5 | Generator inputs | Time + level + weak areas | Level most changes the output; weak areas add targeted emphasis |
 | 6 | Roadmap behavior | Fixed order + review queue | Stable path answers "what now?"; adaptivity lives in the queue |

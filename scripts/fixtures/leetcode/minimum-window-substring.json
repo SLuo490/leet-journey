@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "76",
+  "titleSlug": "minimum-window-substring",
+  "questionTitle": "Minimum Window Substring",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window",
+      "translatedName": null
+    }
+  ]
+}

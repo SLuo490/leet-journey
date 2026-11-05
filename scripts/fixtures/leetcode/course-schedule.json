@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "207",
+  "titleSlug": "course-schedule",
+  "questionTitle": "Course Schedule",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph",
+      "translatedName": null
+    },
+    {
+      "name": "Topological Sort",
+      "slug": "topological-sort",
+      "translatedName": null
+    },
+    {
+      "name": "Directed Acyclic Graph",
+      "slug": "directed-acyclic-graph",
+      "translatedName": null
+    }
+  ]
+}

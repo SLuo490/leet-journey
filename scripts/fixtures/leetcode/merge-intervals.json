@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "56",
+  "titleSlug": "merge-intervals",
+  "questionTitle": "Merge Intervals",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    },
+    {
+      "name": "Quicksort",
+      "slug": "quicksort",
+      "translatedName": null
+    }
+  ]
+}

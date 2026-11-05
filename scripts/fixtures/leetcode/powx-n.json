@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "50",
+  "titleSlug": "powx-n",
+  "questionTitle": "Pow(x, n)",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion",
+      "translatedName": null
+    }
+  ]
+}

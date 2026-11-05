@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "300",
+  "titleSlug": "longest-increasing-subsequence",
+  "questionTitle": "Longest Increasing Subsequence",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "translatedName": null
+    }
+  ]
+}

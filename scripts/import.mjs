@@ -4,18 +4,28 @@
  *
  *   content/curated.json  ──►  src/data/content.json
  *
- * For each curated problem ID, hydrates LeetCode metadata (title, slug,
- * difficulty, tags), maps tags → our ~20-topic taxonomy (§5.3), applies
- * per-problem `primaryTopic` overrides (§5.4), and writes
+ * For each curated problem slug, hydrates LeetCode metadata (numeric id, title,
+ * difficulty, tags) from the **alfa-leetcode-api** REST service (a documented
+ * public API — a deliberate swap out of the fragile unofficial
+ * `leetcode.com/graphql` endpoint), maps tags → our ~20-topic taxonomy (§5.3),
+ * applies per-problem `primaryTopic` overrides (§5.4), and writes
  * `src/data/content.json` **atomically**: the previous file is untouched if
- * anything fails, and the script fails loudly on any unresolvable ID.
+ * anything fails, and the script fails loudly on any unresolvable slug.
+ *
+ * The app's stable key is the numeric `Problem.id`, sourced from the API's
+ * `questionFrontendId` — so switching data sources never touches the app or
+ * any user's progress records.
  *
  * All endpoint fragility is isolated in this deliberately-run tool (SPEC §3).
  *
  * Usage:
- *   node scripts/import.mjs               # fetch from leetcode.com (network)
+ *   node scripts/import.mjs               # fetch from alfa-leetcode-api (network)
  *   node scripts/import.mjs --fixture     # offline: read recorded responses from
- *                                         #   scripts/fixtures/leetcode/<id>.json
+ *                                         #   scripts/fixtures/leetcode/<slug>.json
+ *
+ * Env:
+ *   LEET_API_BASE   base URL override (default: the hosted service; point it at
+ *                   a local `docker run alfaarghya/alfa-leetcode-api` for tests)
  */
 import { createHash } from "node:crypto";
 import {
@@ -35,48 +45,46 @@ const CONTENT_DIR = join(ROOT, "src", "data");
 const CONTENT_PATH = join(CONTENT_DIR, "content.json");
 const FIXTURE_DIR = join(ROOT, "scripts", "fixtures", "leetcode");
 
-/** LeetCode's unofficial GraphQL endpoint. May change; that is by design (SPEC §9). */
-const GRAPHQL_URL = "https://leetcode.com/graphql";
-const LIST_QUERY = `
-query LeetJourneyImport($questionFrontendId: String!) {
-  questionList(questionFrontendId: $questionFrontendId) {
-    questions {
-      questionFrontendId
-      titleSlug
-      title
-      difficulty
-      tags { name }
-    }
-  }
-}`;
+/**
+ * alfa-leetcode-api base URL. Overridable via LEET_API_BASE so the importer and
+ * its tests can run against a local instance (e.g. a dockerized copy on :3000)
+ * instead of the hosted free service.
+ */
+const API_BASE = (
+  process.env.LEET_API_BASE ?? "https://alfa-leetcode-api.onrender.com"
+).replace(/\/+$/, "");
 
-/** LeetCode tag → taxonomy topic (§5.3). Unmapped tags contribute nothing (fallback below). */
+/**
+ * alfa-leetcode-api tag slug → taxonomy topic (§5.3). alfa tags are kebab-case
+ * slugs (e.g. `hash-table`, `heap-priority-queue`), distinct from LeetCode's
+ * official snake_case names. Unmapped tags contribute nothing (fallback below).
+ */
 export const TAG_TO_TOPIC = {
   array: "arrays-hashing",
-  hash_table: "arrays-hashing",
+  "hash-table": "arrays-hashing",
   string: "strings",
-  two_pointers: "two-pointers",
-  sliding_window: "sliding-window",
-  prefix_sum: "prefix-sum",
+  "two-pointers": "two-pointers",
+  "sliding-window": "sliding-window",
+  "prefix-sum": "prefix-sum",
   stack: "stacks-queues",
   queue: "stacks-queues",
-  linked_list: "linked-lists",
-  binary_search: "binary-search",
+  "linked-list": "linked-lists",
+  "binary-search": "binary-search",
   tree: "trees-bst",
-  binary_tree: "trees-bst",
+  "binary-tree": "trees-bst",
+  "binary-search-tree": "trees-bst",
   heap: "heaps",
-  priority_queue: "heaps",
+  "heap-priority-queue": "heaps",
   backtracking: "backtracking",
   trie: "tries",
-  dynamic_programming: "dp-fundamentals",
+  "dynamic-programming": "dp-fundamentals",
   memoization: "dp-fundamentals",
   graph: "graphs",
-  depth_first_search: "graphs",
-  breadth_first_search: "graphs",
-  topological_sort: "graphs",
-  union_find: "union-find",
-  interval: "intervals",
-  bit_manipulation: "bits",
+  "depth-first-search": "graphs",
+  "breadth-first-search": "graphs",
+  "topological-sort": "graphs",
+  "union-find": "union-find",
+  "bit-manipulation": "bits",
   math: "math",
 };
 
@@ -137,85 +145,112 @@ function loadCurated(path = CURATED_PATH) {
     throw new Error("duplicate topic ids in curated file");
   const seen = new Set();
   for (const entry of raw.problems) {
-    if (!Number.isInteger(entry.id))
+    if (typeof entry.slug !== "string" || entry.slug.length === 0) {
       throw new Error(
-        `curated entry with non-integer id: ${JSON.stringify(entry)}`,
+        `curated entry is missing a LeetCode slug: ${JSON.stringify(entry)}`,
       );
-    if (seen.has(entry.id))
-      throw new Error(`duplicate problem id ${entry.id} in curated file`);
-    seen.add(entry.id);
+    }
+    if (seen.has(entry.slug))
+      throw new Error(`duplicate problem slug ${entry.slug} in curated file`);
+    seen.add(entry.slug);
     if (entry.primaryTopic !== undefined && !topicIds.has(entry.primaryTopic)) {
       throw new Error(
-        `problem ${entry.id}: primaryTopic "${entry.primaryTopic}" is not a known topic id`,
+        `problem ${entry.slug}: primaryTopic "${entry.primaryTopic}" is not a known topic id`,
       );
     }
   }
   return raw;
 }
 
-/** Hydrate one problem from LeetCode (network) or a recorded fixture. */
-async function fetchQuestion(id, { fixture }) {
+/** Hydrate one problem from alfa-leetcode-api (network) or a recorded fixture. */
+async function fetchQuestion(slug, { fixture }) {
   if (fixture) {
-    const file = join(FIXTURE_DIR, `${id}.json`);
+    const file = join(FIXTURE_DIR, `${slug}.json`);
     if (!existsSync(file)) {
       throw new Error(
-        `no fixture for problem ${id} (${file}) — record one, or run without --fixture`,
+        `no fixture for ${slug} (${file}) — record one, or run without --fixture`,
       );
     }
-    return parseQuestion(JSON.parse(readFileSync(file, "utf8")), id);
+    return parseQuestion(JSON.parse(readFileSync(file, "utf8")), slug);
   }
-  const res = await fetch(GRAPHQL_URL, {
-    method: "POST",
-    headers: {
-      "content-type": "application/json",
-      // LeetCode rejects the default Node user agent.
-      "user-agent":
-        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-    },
-    body: JSON.stringify({
-      query: LIST_QUERY,
-      variables: { questionFrontendId: String(id) },
-    }),
-  });
+  const url = `${API_BASE}/select?titleSlug=${encodeURIComponent(slug)}`;
+  let res;
+  try {
+    res = await fetch(url, { headers: { accept: "application/json" } });
+  } catch (err) {
+    throw new Error(
+      `network error fetching ${slug} (${url}): ${err.message}; previous content.json left untouched`,
+    );
+  }
   if (!res.ok) {
     throw new Error(
-      `leetcode.com responded ${res.status} for problem ${id} — endpoint may have changed; previous content.json left untouched`,
+      `alfa-leetcode-api responded ${res.status} for ${slug} — ${await describeFailure(res)}; previous content.json left untouched`,
     );
   }
-  return parseQuestion(await res.json(), id);
+  return parseQuestion(await res.json(), slug);
 }
 
-function parseQuestion(payload, expectedId) {
-  const q = payload?.data?.questionList?.questions?.[0];
-  if (!q || String(q.questionFrontendId) !== String(expectedId)) {
+/**
+ * Turn a non-2xx response into a short, actionable detail string so a broken or
+ * renamed endpoint is diagnosable without re-running the network call by hand.
+ */
+async function describeFailure(res) {
+  let text = "";
+  try {
+    text = await res.text();
+  } catch {
+    // body unreadable — fall through to the status-only hint below
+  }
+  return text
+    ? `endpoint may have changed: ${text.slice(0, 200)}`
+    : "endpoint may have changed";
+}
+
+/**
+ * Validate and normalize one alfa `/select` response. The API returns
+ * `questionFrontendId` as a string; we coerce it to the numeric stable key.
+ */
+function parseQuestion(payload, expectedSlug) {
+  if (!payload || payload.titleSlug !== expectedSlug) {
     throw new Error(
-      `could not resolve problem ${expectedId} from LeetCode response`,
+      `could not resolve "${expectedSlug}" from alfa-leetcode-api response`,
     );
   }
-  if (!["Easy", "Medium", "Hard"].includes(q.difficulty)) {
+  const id = Number(payload.questionFrontendId);
+  if (!Number.isInteger(id) || id <= 0) {
     throw new Error(
-      `problem ${expectedId}: unexpected difficulty "${q.difficulty}"`,
+      `problem ${expectedSlug}: unexpected questionFrontendId ${JSON.stringify(
+        payload.questionFrontendId,
+      )}`,
     );
+  }
+  if (!["Easy", "Medium", "Hard"].includes(payload.difficulty)) {
+    throw new Error(
+      `problem ${expectedSlug}: unexpected difficulty "${payload.difficulty}"`,
+    );
+  }
+  if (typeof payload.questionTitle !== "string" || payload.questionTitle.length === 0) {
+    throw new Error(`problem ${expectedSlug}: missing questionTitle`);
   }
   return {
-    id: Number(q.questionFrontendId),
-    slug: q.titleSlug,
-    title: q.title,
-    difficulty: q.difficulty,
-    tags: (q.tags ?? []).map((t) => t.name),
+    id,
+    slug: payload.titleSlug,
+    title: payload.questionTitle,
+    difficulty: payload.difficulty,
+    tags: (payload.topicTags ?? []).map((t) => t.slug).filter(Boolean),
   };
 }
 
 /**
  * Build the full content document. Pure with respect to `fetched` so it is
- * unit-testable; the async network/fixture layer feeds it.
+ * unit-testable; the async network/fixture layer feeds it (keyed by slug).
  */
 export function buildContent(curated, fetched) {
   const topics = curated.topics;
   const problems = curated.problems.map((entry) => {
-    const f = fetched[entry.id];
+    const f = fetched[entry.slug];
     if (!f)
-      throw new Error(`missing hydrated metadata for problem ${entry.id}`);
+      throw new Error(`missing hydrated metadata for ${entry.slug}`);
     return {
       id: f.id,
       slug: f.slug,
@@ -253,15 +288,14 @@ export async function runImport(opts = {}) {
   const outPath = opts.outPath ?? CONTENT_PATH;
   const curated = loadCurated(curatedPath);
 
-  const missing = opts.fixture
-    ? readdirSync(FIXTURE_DIR).map((f) => Number(f.replace(".json", "")))
-    : [];
   if (opts.fixture) {
-    const have = new Set(missing);
+    const have = new Set(
+      readdirSync(FIXTURE_DIR).map((f) => f.replace(/\.json$/, "")),
+    );
     for (const entry of curated.problems) {
-      if (!have.has(entry.id)) {
+      if (!have.has(entry.slug)) {
         throw new Error(
-          `fixture mode: no recorded response for curated problem ${entry.id} — record scripts/fixtures/leetcode/${entry.id}.json first`,
+          `fixture mode: no recorded response for ${entry.slug} — record scripts/fixtures/leetcode/${entry.slug}.json first`,
         );
       }
     }
@@ -269,10 +303,11 @@ export async function runImport(opts = {}) {
 
   const fetched = {};
   for (const entry of curated.problems) {
-    fetched[entry.id] = await fetchQuestion(entry.id, {
+    fetched[entry.slug] = await fetchQuestion(entry.slug, {
       fixture: Boolean(opts.fixture),
     });
-    if (!opts.fixture) await new Promise((r) => setTimeout(r, 250)); // be polite to leetcode.com
+    if (!opts.fixture)
+      await new Promise((r) => setTimeout(r, 250)); // be polite to the hosted service
   }
 
   const { topics, problems } = buildContent(curated, fetched);
@@ -299,6 +334,10 @@ if (isMain) {
     .catch((err) => {
       console.error(`✗ import failed: ${err.message}`);
       console.error("  previous content.json left untouched (atomic write).");
-      process.exit(1);
+      // Set the exit code but do NOT call process.exit(): a hard exit while the
+      // fetch keep-alive socket is still closing trips a libuv assertion on
+      // Windows ("!(handle->flags & UV_HANDLE_CLOSING)", src/win/async.c). Letting
+      // the event loop drain closes the handle cleanly and still yields exit 1.
+      process.exitCode = 1;
     });
 }

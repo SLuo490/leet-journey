@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "206",
+  "titleSlug": "reverse-linked-list",
+  "questionTitle": "Reverse Linked List",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list",
+      "translatedName": null
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion",
+      "translatedName": null
+    }
+  ]
+}

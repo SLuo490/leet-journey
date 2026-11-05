@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "215",
+  "titleSlug": "kth-largest-element-in-an-array",
+  "questionTitle": "Kth Largest Element in an Array",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue",
+      "translatedName": null
+    },
+    {
+      "name": "Quickselect",
+      "slug": "quickselect",
+      "translatedName": null
+    }
+  ]
+}

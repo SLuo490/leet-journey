@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "198",
+  "titleSlug": "house-robber",
+  "questionTitle": "House Robber",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    }
+  ]
+}
