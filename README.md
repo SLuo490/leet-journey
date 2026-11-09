@@ -38,9 +38,10 @@ never touches the app or any user's progress records.
 
 `content/curated.json` is hand-maintained: the ~20-topic taxonomy (fixed pedagogical
 order) plus one entry per problem (`slug`, optional `primaryTopic` override, optional
-`note`). The current file seeds a starter core (~30 famous problems across the ~20-topic
-taxonomy); the full ~600–900 problem library grows via incremental curation PRs —
-curation work never blocks app development (SPEC §5.1).
+`note`). The current file seeds the starter core (~100 problems spanning the ~20-topic
+taxonomy, with a genuine Easy → Medium → Hard ramp per topic); the full ~600–900 problem
+library grows via incremental curation PRs — curation work never blocks app development
+(SPEC §5.1).
 
 ## Layout
 

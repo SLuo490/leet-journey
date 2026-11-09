@@ -145,15 +145,19 @@ describe("runImport (fixture mode)", () => {
   const outDir = () => mkdtempSync(join(tmpdir(), "lj-import-"));
 
   it("resolves every curated problem offline and writes a valid document", async () => {
+    const curatedPath = join(ROOT, "content", "curated.json");
+    // Drive the expected size from the curated file itself, so the test keeps
+    // passing as the library grows (SPEC §5.1: the core grows per-topic over time).
+    const curatedLen = JSON.parse(readFileSync(curatedPath, "utf8")).problems.length;
     const outPath = join(outDir(), "content.json");
     const doc = await runImport({
       fixture: true,
-      curatedPath: join(ROOT, "content", "curated.json"),
+      curatedPath,
       outPath,
     });
 
     expect(doc.topics).toHaveLength(20);
-    expect(doc.problems).toHaveLength(30);
+    expect(doc.problems).toHaveLength(curatedLen);
     // Stable numeric ids (sourced from the API's questionFrontendId).
     for (const p of doc.problems) {
       expect(Number.isInteger(p.id) && p.id > 0).toBe(true);
