@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "435",
+  "titleSlug": "non-overlapping-intervals",
+  "questionTitle": "Non-overlapping Intervals",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    }
+  ]
+}

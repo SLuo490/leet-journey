@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "389",
+  "titleSlug": "find-the-difference",
+  "questionTitle": "Find the Difference",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    }
+  ]
+}

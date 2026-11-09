@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "43",
+  "titleSlug": "multiply-strings",
+  "questionTitle": "Multiply Strings",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation",
+      "translatedName": null
+    }
+  ]
+}

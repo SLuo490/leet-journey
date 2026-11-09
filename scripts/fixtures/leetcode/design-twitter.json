@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "355",
+  "titleSlug": "design-twitter",
+  "questionTitle": "Design Twitter",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue",
+      "translatedName": null
+    }
+  ]
+}

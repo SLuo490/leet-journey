@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "78",
+  "titleSlug": "subsets",
+  "questionTitle": "Subsets",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking",
+      "translatedName": null
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation",
+      "translatedName": null
+    }
+  ]
+}

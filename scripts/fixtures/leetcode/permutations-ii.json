@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "47",
+  "titleSlug": "permutations-ii",
+  "questionTitle": "Permutations II",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    }
+  ]
+}

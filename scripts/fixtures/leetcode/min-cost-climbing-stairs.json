@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "746",
+  "titleSlug": "min-cost-climbing-stairs",
+  "questionTitle": "Min Cost Climbing Stairs",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    }
+  ]
+}

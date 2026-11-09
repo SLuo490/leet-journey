@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "437",
+  "titleSlug": "path-sum-iii",
+  "questionTitle": "Path Sum III",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree",
+      "translatedName": null
+    }
+  ]
+}

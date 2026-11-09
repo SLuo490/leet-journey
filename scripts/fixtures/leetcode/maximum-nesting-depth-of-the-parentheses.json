@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "1614",
+  "titleSlug": "maximum-nesting-depth-of-the-parentheses",
+  "questionTitle": "Maximum Nesting Depth of the Parentheses",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Bracket Sequences",
+      "slug": "bracket-sequences",
+      "translatedName": null
+    }
+  ]
+}

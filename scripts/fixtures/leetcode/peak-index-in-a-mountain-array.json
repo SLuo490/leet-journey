@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "852",
+  "titleSlug": "peak-index-in-a-mountain-array",
+  "questionTitle": "Peak Index in a Mountain Array",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    },
+    {
+      "name": "Ternary Search",
+      "slug": "ternary-search",
+      "translatedName": null
+    }
+  ]
+}

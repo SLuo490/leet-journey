@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "114",
+  "titleSlug": "flatten-binary-tree-to-linked-list",
+  "questionTitle": "Flatten Binary Tree to Linked List",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Tree",
+      "slug": "tree",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree",
+      "translatedName": null
+    }
+  ]
+}

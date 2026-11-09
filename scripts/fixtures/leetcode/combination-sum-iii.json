@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "216",
+  "titleSlug": "combination-sum-iii",
+  "questionTitle": "Combination Sum III",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking",
+      "translatedName": null
+    }
+  ]
+}

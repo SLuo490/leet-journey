@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "415",
+  "titleSlug": "add-strings",
+  "questionTitle": "Add Strings",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation",
+      "translatedName": null
+    }
+  ]
+}

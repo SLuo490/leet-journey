@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "69",
+  "titleSlug": "sqrtx",
+  "questionTitle": "Sqrt(x)",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    },
+    {
+      "name": "Newton's Method",
+      "slug": "newtons-method",
+      "translatedName": null
+    }
+  ]
+}

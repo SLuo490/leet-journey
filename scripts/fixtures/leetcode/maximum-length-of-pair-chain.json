@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "646",
+  "titleSlug": "maximum-length-of-pair-chain",
+  "questionTitle": "Maximum Length of Pair Chain",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    },
+    {
+      "name": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "translatedName": null
+    }
+  ]
+}

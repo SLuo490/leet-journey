@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "525",
+  "titleSlug": "contiguous-array",
+  "questionTitle": "Contiguous Array",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "230",
+  "titleSlug": "kth-smallest-element-in-a-bst",
+  "questionTitle": "Kth Smallest Element in a BST",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search Tree",
+      "slug": "binary-search-tree",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree",
+      "translatedName": null
+    }
+  ]
+}

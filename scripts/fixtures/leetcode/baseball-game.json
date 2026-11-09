@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "682",
+  "titleSlug": "baseball-game",
+  "questionTitle": "Baseball Game",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "978",
+  "titleSlug": "longest-turbulent-subarray",
+  "questionTitle": "Longest Turbulent Subarray",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window",
+      "translatedName": null
+    }
+  ]
+}

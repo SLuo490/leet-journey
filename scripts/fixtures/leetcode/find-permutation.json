@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "484",
+  "titleSlug": "find-permutation",
+  "questionTitle": "Find Permutation",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    }
+  ]
+}

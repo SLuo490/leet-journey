@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "62",
+  "titleSlug": "unique-paths",
+  "questionTitle": "Unique Paths",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Combinatorics",
+      "slug": "combinatorics",
+      "translatedName": null
+    }
+  ]
+}

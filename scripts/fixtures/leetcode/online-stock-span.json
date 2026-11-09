@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "901",
+  "titleSlug": "online-stock-span",
+  "questionTitle": "Online Stock Span",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack",
+      "translatedName": null
+    },
+    {
+      "name": "Data Stream",
+      "slug": "data-stream",
+      "translatedName": null
+    }
+  ]
+}

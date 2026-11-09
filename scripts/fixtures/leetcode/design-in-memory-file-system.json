@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "588",
+  "titleSlug": "design-in-memory-file-system",
+  "questionTitle": "Design In-Memory File System",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Trie",
+      "slug": "trie",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    }
+  ]
+}

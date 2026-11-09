@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "857",
+  "titleSlug": "minimum-cost-to-hire-k-workers",
+  "questionTitle": "Minimum Cost to Hire K Workers",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue",
+      "translatedName": null
+    }
+  ]
+}

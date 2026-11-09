@@ -1,0 +1,43 @@
+{
+  "questionFrontendId": "486",
+  "titleSlug": "predict-the-winner",
+  "questionTitle": "Predict the Winner",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion",
+      "translatedName": null
+    },
+    {
+      "name": "Minimax",
+      "slug": "minimax-algorithm",
+      "translatedName": null
+    },
+    {
+      "name": "Game Theory",
+      "slug": "game-theory",
+      "translatedName": null
+    },
+    {
+      "name": "Zero-Sum Game",
+      "slug": "zero-sum-game",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "819",
+  "titleSlug": "most-common-word",
+  "questionTitle": "Most Common Word",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Counting",
+      "slug": "counting",
+      "translatedName": null
+    }
+  ]
+}

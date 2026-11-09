@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "2296",
+  "titleSlug": "design-a-text-editor",
+  "questionTitle": "Design a Text Editor",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Simulation",
+      "slug": "simulation",
+      "translatedName": null
+    },
+    {
+      "name": "Doubly-Linked List",
+      "slug": "doubly-linked-list",
+      "translatedName": null
+    }
+  ]
+}

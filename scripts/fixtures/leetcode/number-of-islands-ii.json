@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "305",
+  "titleSlug": "number-of-islands-ii",
+  "questionTitle": "Number of Islands II",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find",
+      "translatedName": null
+    }
+  ]
+}

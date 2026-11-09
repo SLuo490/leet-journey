@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "138",
+  "titleSlug": "copy-list-with-random-pointer",
+  "questionTitle": "Copy List with Random Pointer",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list",
+      "translatedName": null
+    }
+  ]
+}

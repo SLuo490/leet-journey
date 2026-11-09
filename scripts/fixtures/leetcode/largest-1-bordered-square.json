@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "1139",
+  "titleSlug": "largest-1-bordered-square",
+  "questionTitle": "Largest 1-Bordered Square",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix",
+      "translatedName": null
+    }
+  ]
+}

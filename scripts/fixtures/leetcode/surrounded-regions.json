@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "130",
+  "titleSlug": "surrounded-regions",
+  "questionTitle": "Surrounded Regions",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find",
+      "translatedName": null
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix",
+      "translatedName": null
+    }
+  ]
+}

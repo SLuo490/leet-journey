@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "79",
+  "titleSlug": "word-search",
+  "questionTitle": "Word Search",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix",
+      "translatedName": null
+    }
+  ]
+}

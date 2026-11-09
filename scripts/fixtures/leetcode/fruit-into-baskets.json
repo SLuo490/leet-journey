@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "904",
+  "titleSlug": "fruit-into-baskets",
+  "questionTitle": "Fruit Into Baskets",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window",
+      "translatedName": null
+    }
+  ]
+}

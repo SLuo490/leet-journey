@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "274",
+  "titleSlug": "h-index",
+  "questionTitle": "H-Index",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    },
+    {
+      "name": "Counting Sort",
+      "slug": "counting-sort",
+      "translatedName": null
+    }
+  ]
+}

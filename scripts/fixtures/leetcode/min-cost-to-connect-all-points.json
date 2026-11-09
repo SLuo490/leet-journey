@@ -1,0 +1,43 @@
+{
+  "questionFrontendId": "1584",
+  "titleSlug": "min-cost-to-connect-all-points",
+  "questionTitle": "Min Cost to Connect All Points",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find",
+      "translatedName": null
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph",
+      "translatedName": null
+    },
+    {
+      "name": "Minimum Spanning Tree",
+      "slug": "minimum-spanning-tree",
+      "translatedName": null
+    },
+    {
+      "name": "Prim's Algorithm",
+      "slug": "prims-algorithm",
+      "translatedName": null
+    },
+    {
+      "name": "Kruskal's Algorithm",
+      "slug": "kruskals-algorithm",
+      "translatedName": null
+    },
+    {
+      "name": "Borůvka's Algorithm",
+      "slug": "boruvkas-algorithm",
+      "translatedName": null
+    }
+  ]
+}

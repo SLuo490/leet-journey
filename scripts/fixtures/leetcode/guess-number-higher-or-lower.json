@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "374",
+  "titleSlug": "guess-number-higher-or-lower",
+  "questionTitle": "Guess Number Higher or Lower",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    },
+    {
+      "name": "Interactive",
+      "slug": "interactive",
+      "translatedName": null
+    }
+  ]
+}

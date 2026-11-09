@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "947",
+  "titleSlug": "most-stones-removed-with-same-row-or-column",
+  "questionTitle": "Most Stones Removed with Same Row or Column",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find",
+      "translatedName": null
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph",
+      "translatedName": null
+    },
+    {
+      "name": "Bipartite Graph",
+      "slug": "bipartite-graph",
+      "translatedName": null
+    }
+  ]
+}

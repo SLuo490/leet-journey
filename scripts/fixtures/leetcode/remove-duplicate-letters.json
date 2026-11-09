@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "316",
+  "titleSlug": "remove-duplicate-letters",
+  "questionTitle": "Remove Duplicate Letters",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "731",
+  "titleSlug": "my-calendar-ii",
+  "questionTitle": "My Calendar II",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Segment Tree",
+      "slug": "segment-tree",
+      "translatedName": null
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum",
+      "translatedName": null
+    },
+    {
+      "name": "Ordered Set",
+      "slug": "ordered-set",
+      "translatedName": null
+    }
+  ]
+}

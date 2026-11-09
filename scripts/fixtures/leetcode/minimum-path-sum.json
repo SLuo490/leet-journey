@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "64",
+  "titleSlug": "minimum-path-sum",
+  "questionTitle": "Minimum Path Sum",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix",
+      "translatedName": null
+    }
+  ]
+}

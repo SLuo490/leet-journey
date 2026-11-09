@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "416",
+  "titleSlug": "partition-equal-subset-sum",
+  "questionTitle": "Partition Equal Subset Sum",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Knapsack Problem",
+      "slug": "knapsack-problem",
+      "translatedName": null
+    },
+    {
+      "name": "0-1 Knapsack",
+      "slug": "0-1-knapsack",
+      "translatedName": null
+    }
+  ]
+}

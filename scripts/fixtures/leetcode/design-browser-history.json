@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "1472",
+  "titleSlug": "design-browser-history",
+  "questionTitle": "Design Browser History",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Doubly-Linked List",
+      "slug": "doubly-linked-list",
+      "translatedName": null
+    },
+    {
+      "name": "Data Stream",
+      "slug": "data-stream",
+      "translatedName": null
+    }
+  ]
+}

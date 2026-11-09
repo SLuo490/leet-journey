@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "1668",
+  "titleSlug": "maximum-repeating-substring",
+  "questionTitle": "Maximum Repeating Substring",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "String Matching",
+      "slug": "string-matching",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "643",
+  "titleSlug": "maximum-average-subarray-i",
+  "questionTitle": "Maximum Average Subarray I",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window",
+      "translatedName": null
+    }
+  ]
+}

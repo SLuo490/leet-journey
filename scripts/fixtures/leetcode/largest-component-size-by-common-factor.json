@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "952",
+  "titleSlug": "largest-component-size-by-common-factor",
+  "questionTitle": "Largest Component Size by Common Factor",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find",
+      "translatedName": null
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory",
+      "translatedName": null
+    },
+    {
+      "name": "Prime Factorization",
+      "slug": "prime-factorization",
+      "translatedName": null
+    }
+  ]
+}

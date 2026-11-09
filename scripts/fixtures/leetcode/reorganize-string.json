@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "767",
+  "titleSlug": "reorganize-string",
+  "questionTitle": "Reorganize String",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue",
+      "translatedName": null
+    },
+    {
+      "name": "Counting",
+      "slug": "counting",
+      "translatedName": null
+    }
+  ]
+}

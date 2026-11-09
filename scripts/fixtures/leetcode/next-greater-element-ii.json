@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "503",
+  "titleSlug": "next-greater-element-ii",
+  "questionTitle": "Next Greater Element II",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack",
+      "translatedName": null
+    }
+  ]
+}

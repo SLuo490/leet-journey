@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "236",
+  "titleSlug": "lowest-common-ancestor-of-a-binary-tree",
+  "questionTitle": "Lowest Common Ancestor of a Binary Tree",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Tree",
+      "slug": "tree",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Lifting",
+      "slug": "binary-lifting",
+      "translatedName": null
+    },
+    {
+      "name": "Lowest Common Ancestor",
+      "slug": "lowest-common-ancestor",
+      "translatedName": null
+    }
+  ]
+}

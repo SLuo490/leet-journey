@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "724",
+  "titleSlug": "find-pivot-index",
+  "questionTitle": "Find Pivot Index",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "240",
+  "titleSlug": "search-a-2d-matrix-ii",
+  "questionTitle": "Search a 2D Matrix II",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer",
+      "translatedName": null
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix",
+      "translatedName": null
+    }
+  ]
+}

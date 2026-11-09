@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "397",
+  "titleSlug": "integer-replacement",
+  "questionTitle": "Integer Replacement",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation",
+      "translatedName": null
+    },
+    {
+      "name": "Memoization",
+      "slug": "memoization",
+      "translatedName": null
+    }
+  ]
+}

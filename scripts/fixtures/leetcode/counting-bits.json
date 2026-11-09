@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "338",
+  "titleSlug": "counting-bits",
+  "questionTitle": "Counting Bits",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation",
+      "translatedName": null
+    }
+  ]
+}

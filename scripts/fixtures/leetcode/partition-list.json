@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "86",
+  "titleSlug": "partition-list",
+  "questionTitle": "Partition List",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list",
+      "translatedName": null
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers",
+      "translatedName": null
+    }
+  ]
+}

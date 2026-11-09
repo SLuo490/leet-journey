@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "1091",
+  "titleSlug": "shortest-path-in-binary-matrix",
+  "questionTitle": "Shortest Path in Binary Matrix",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix",
+      "translatedName": null
+    }
+  ]
+}

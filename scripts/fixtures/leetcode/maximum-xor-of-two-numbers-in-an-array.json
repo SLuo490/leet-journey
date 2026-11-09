@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "421",
+  "titleSlug": "maximum-xor-of-two-numbers-in-an-array",
+  "questionTitle": "Maximum XOR of Two Numbers in an Array",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation",
+      "translatedName": null
+    },
+    {
+      "name": "Trie",
+      "slug": "trie",
+      "translatedName": null
+    }
+  ]
+}

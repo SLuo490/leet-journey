@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "676",
+  "titleSlug": "implement-magic-dictionary",
+  "questionTitle": "Implement Magic Dictionary",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Trie",
+      "slug": "trie",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "1323",
+  "titleSlug": "maximum-69-number",
+  "questionTitle": "Maximum 69 Number",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    }
+  ]
+}

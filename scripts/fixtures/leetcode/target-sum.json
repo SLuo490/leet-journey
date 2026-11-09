@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "494",
+  "titleSlug": "target-sum",
+  "questionTitle": "Target Sum",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking",
+      "translatedName": null
+    },
+    {
+      "name": "Knapsack Problem",
+      "slug": "knapsack-problem",
+      "translatedName": null
+    },
+    {
+      "name": "0-1 Knapsack",
+      "slug": "0-1-knapsack",
+      "translatedName": null
+    }
+  ]
+}

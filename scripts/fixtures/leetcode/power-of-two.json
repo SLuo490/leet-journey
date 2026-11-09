@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "231",
+  "titleSlug": "power-of-two",
+  "questionTitle": "Power of Two",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation",
+      "translatedName": null
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion",
+      "translatedName": null
+    }
+  ]
+}

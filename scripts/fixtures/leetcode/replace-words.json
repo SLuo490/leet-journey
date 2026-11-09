@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "648",
+  "titleSlug": "replace-words",
+  "questionTitle": "Replace Words",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Trie",
+      "slug": "trie",
+      "translatedName": null
+    }
+  ]
+}

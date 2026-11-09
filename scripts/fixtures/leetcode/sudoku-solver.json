@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "37",
+  "titleSlug": "sudoku-solver",
+  "questionTitle": "Sudoku Solver",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking",
+      "translatedName": null
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix",
+      "translatedName": null
+    },
+    {
+      "name": "Algorithm X",
+      "slug": "algorithm-x",
+      "translatedName": null
+    },
+    {
+      "name": "Dancing Links",
+      "slug": "dancing-links",
+      "translatedName": null
+    }
+  ]
+}

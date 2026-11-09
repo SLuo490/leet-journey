@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "395",
+  "titleSlug": "longest-substring-with-at-least-k-repeating-characters",
+  "questionTitle": "Longest Substring with At Least K Repeating Characters",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer",
+      "translatedName": null
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window",
+      "translatedName": null
+    }
+  ]
+}

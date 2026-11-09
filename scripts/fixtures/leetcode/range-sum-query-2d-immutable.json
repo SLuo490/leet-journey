@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "304",
+  "titleSlug": "range-sum-query-2d-immutable",
+  "questionTitle": "Range Sum Query 2D - Immutable",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Matrix",
+      "slug": "matrix",
+      "translatedName": null
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum",
+      "translatedName": null
+    }
+  ]
+}

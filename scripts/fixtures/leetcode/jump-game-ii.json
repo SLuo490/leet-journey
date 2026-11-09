@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "45",
+  "titleSlug": "jump-game-ii",
+  "questionTitle": "Jump Game II",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    }
+  ]
+}

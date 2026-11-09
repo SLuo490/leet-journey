@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "312",
+  "titleSlug": "burst-balloons",
+  "questionTitle": "Burst Balloons",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    }
+  ]
+}

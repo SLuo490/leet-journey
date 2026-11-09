@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "325",
+  "titleSlug": "maximum-size-subarray-sum-equals-k",
+  "questionTitle": "Maximum Size Subarray Sum Equals k",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "373",
+  "titleSlug": "find-k-pairs-with-smallest-sums",
+  "questionTitle": "Find K Pairs with Smallest Sums",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "787",
+  "titleSlug": "cheapest-flights-within-k-stops",
+  "questionTitle": "Cheapest Flights Within K Stops",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph",
+      "translatedName": null
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue",
+      "translatedName": null
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "150",
+  "titleSlug": "evaluate-reverse-polish-notation",
+  "questionTitle": "Evaluate Reverse Polish Notation",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "287",
+  "titleSlug": "find-the-duplicate-number",
+  "questionTitle": "Find the Duplicate Number",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation",
+      "translatedName": null
+    },
+    {
+      "name": "Pigeonhole Principle",
+      "slug": "pigeonhole-principle",
+      "translatedName": null
+    },
+    {
+      "name": "Floyd's Cycle Finding Algorithm",
+      "slug": "floyds-cycle-finding-algorithm",
+      "translatedName": null
+    }
+  ]
+}

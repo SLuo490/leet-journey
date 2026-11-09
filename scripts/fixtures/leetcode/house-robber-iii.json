@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "337",
+  "titleSlug": "house-robber-iii",
+  "questionTitle": "House Robber III",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Tree",
+      "slug": "tree",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree",
+      "translatedName": null
+    },
+    {
+      "name": "DP on Trees",
+      "slug": "dp-on-trees",
+      "translatedName": null
+    }
+  ]
+}

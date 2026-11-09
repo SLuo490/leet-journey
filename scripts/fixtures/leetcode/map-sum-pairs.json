@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "677",
+  "titleSlug": "map-sum-pairs",
+  "questionTitle": "Map Sum Pairs",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Trie",
+      "slug": "trie",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "659",
+  "titleSlug": "split-array-into-consecutive-subsequences",
+  "questionTitle": "Split Array into Consecutive Subsequences",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue",
+      "translatedName": null
+    }
+  ]
+}

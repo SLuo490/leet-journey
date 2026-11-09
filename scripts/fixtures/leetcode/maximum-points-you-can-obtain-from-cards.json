@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "1423",
+  "titleSlug": "maximum-points-you-can-obtain-from-cards",
+  "questionTitle": "Maximum Points You Can Obtain from Cards",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window",
+      "translatedName": null
+    },
+    {
+      "name": "Prefix Sum",
+      "slug": "prefix-sum",
+      "translatedName": null
+    }
+  ]
+}

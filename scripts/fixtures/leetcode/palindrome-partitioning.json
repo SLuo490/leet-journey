@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "131",
+  "titleSlug": "palindrome-partitioning",
+  "questionTitle": "Palindrome Partitioning",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Backtracking",
+      "slug": "backtracking",
+      "translatedName": null
+    }
+  ]
+}

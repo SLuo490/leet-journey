@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "1011",
+  "titleSlug": "capacity-to-ship-packages-within-d-days",
+  "questionTitle": "Capacity To Ship Packages Within D Days",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    }
+  ]
+}

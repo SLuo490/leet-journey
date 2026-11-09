@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "153",
+  "titleSlug": "find-minimum-in-rotated-sorted-array",
+  "questionTitle": "Find Minimum in Rotated Sorted Array",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    }
+  ]
+}

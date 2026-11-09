@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "309",
+  "titleSlug": "best-time-to-buy-and-sell-stock-with-cooldown",
+  "questionTitle": "Best Time to Buy and Sell Stock with Cooldown",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    }
+  ]
+}

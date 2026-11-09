@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "371",
+  "titleSlug": "sum-of-two-integers",
+  "questionTitle": "Sum of Two Integers",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation",
+      "translatedName": null
+    }
+  ]
+}

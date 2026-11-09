@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "547",
+  "titleSlug": "number-of-provinces",
+  "questionTitle": "Number of Provinces",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find",
+      "translatedName": null
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph",
+      "translatedName": null
+    }
+  ]
+}

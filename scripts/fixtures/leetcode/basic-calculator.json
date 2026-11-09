@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "224",
+  "titleSlug": "basic-calculator",
+  "questionTitle": "Basic Calculator",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion",
+      "translatedName": null
+    }
+  ]
+}

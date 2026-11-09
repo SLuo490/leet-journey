@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "668",
+  "titleSlug": "kth-smallest-number-in-multiplication-table",
+  "questionTitle": "Kth Smallest Number in Multiplication Table",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    }
+  ]
+}

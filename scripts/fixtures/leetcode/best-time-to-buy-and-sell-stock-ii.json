@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "122",
+  "titleSlug": "best-time-to-buy-and-sell-stock-ii",
+  "questionTitle": "Best Time to Buy and Sell Stock II",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    }
+  ]
+}

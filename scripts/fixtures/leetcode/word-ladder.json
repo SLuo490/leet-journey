@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "127",
+  "titleSlug": "word-ladder",
+  "questionTitle": "Word Ladder",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Bidirectional Search",
+      "slug": "bidirectional-search",
+      "translatedName": null
+    }
+  ]
+}

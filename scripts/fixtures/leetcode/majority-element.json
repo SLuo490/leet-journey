@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "169",
+  "titleSlug": "majority-element",
+  "questionTitle": "Majority Element",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Divide and Conquer",
+      "slug": "divide-and-conquer",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    },
+    {
+      "name": "Counting",
+      "slug": "counting",
+      "translatedName": null
+    },
+    {
+      "name": "Boyer–Moore Majority Vote Algorithm",
+      "slug": "boyer-moore-majority-vote-algorithm",
+      "translatedName": null
+    }
+  ]
+}

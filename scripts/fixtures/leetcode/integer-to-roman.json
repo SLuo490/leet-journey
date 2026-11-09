@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "12",
+  "titleSlug": "integer-to-roman",
+  "questionTitle": "Integer to Roman",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    }
+  ]
+}

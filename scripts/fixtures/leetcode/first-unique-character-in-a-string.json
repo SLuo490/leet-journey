@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "387",
+  "titleSlug": "first-unique-character-in-a-string",
+  "questionTitle": "First Unique Character in a String",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Queue",
+      "slug": "queue",
+      "translatedName": null
+    },
+    {
+      "name": "Counting",
+      "slug": "counting",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "765",
+  "titleSlug": "couples-holding-hands",
+  "questionTitle": "Couples Holding Hands",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Greedy",
+      "slug": "greedy",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find",
+      "translatedName": null
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph",
+      "translatedName": null
+    }
+  ]
+}

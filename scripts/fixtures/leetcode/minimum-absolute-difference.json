@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "1200",
+  "titleSlug": "minimum-absolute-difference",
+  "questionTitle": "Minimum Absolute Difference",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    }
+  ]
+}

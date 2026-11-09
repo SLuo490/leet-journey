@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "245",
+  "titleSlug": "shortest-word-distance-iii",
+  "questionTitle": "Shortest Word Distance III",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    }
+  ]
+}

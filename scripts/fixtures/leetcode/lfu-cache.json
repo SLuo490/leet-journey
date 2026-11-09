@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "460",
+  "titleSlug": "lfu-cache",
+  "questionTitle": "LFU Cache",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Linked List",
+      "slug": "linked-list",
+      "translatedName": null
+    },
+    {
+      "name": "Design",
+      "slug": "design",
+      "translatedName": null
+    },
+    {
+      "name": "Doubly-Linked List",
+      "slug": "doubly-linked-list",
+      "translatedName": null
+    }
+  ]
+}

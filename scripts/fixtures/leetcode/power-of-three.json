@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "326",
+  "titleSlug": "power-of-three",
+  "questionTitle": "Power of Three",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion",
+      "translatedName": null
+    }
+  ]
+}

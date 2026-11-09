@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "71",
+  "titleSlug": "simplify-path",
+  "questionTitle": "Simplify Path",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    }
+  ]
+}

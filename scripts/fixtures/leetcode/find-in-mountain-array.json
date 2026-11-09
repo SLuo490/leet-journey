@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "1095",
+  "titleSlug": "find-in-mountain-array",
+  "questionTitle": "Find in Mountain Array",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    },
+    {
+      "name": "Interactive",
+      "slug": "interactive",
+      "translatedName": null
+    },
+    {
+      "name": "Ternary Search",
+      "slug": "ternary-search",
+      "translatedName": null
+    }
+  ]
+}

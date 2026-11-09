@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "219",
+  "titleSlug": "contains-duplicate-ii",
+  "questionTitle": "Contains Duplicate II",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "Sliding Window",
+      "slug": "sliding-window",
+      "translatedName": null
+    }
+  ]
+}

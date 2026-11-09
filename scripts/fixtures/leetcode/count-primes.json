@@ -1,0 +1,43 @@
+{
+  "questionFrontendId": "204",
+  "titleSlug": "count-primes",
+  "questionTitle": "Count Primes",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Enumeration",
+      "slug": "enumeration",
+      "translatedName": null
+    },
+    {
+      "name": "Number Theory",
+      "slug": "number-theory",
+      "translatedName": null
+    },
+    {
+      "name": "Primality Test",
+      "slug": "primality-test",
+      "translatedName": null
+    },
+    {
+      "name": "Sieve Theory",
+      "slug": "sieve-theory",
+      "translatedName": null
+    },
+    {
+      "name": "Prime Number Sieve",
+      "slug": "prime-number-sieve",
+      "translatedName": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "33",
+  "titleSlug": "search-in-rotated-sorted-array",
+  "questionTitle": "Search in Rotated Sorted Array",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search",
+      "translatedName": null
+    }
+  ]
+}

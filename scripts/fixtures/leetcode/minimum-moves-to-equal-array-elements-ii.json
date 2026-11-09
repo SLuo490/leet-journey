@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "462",
+  "titleSlug": "minimum-moves-to-equal-array-elements-ii",
+  "questionTitle": "Minimum Moves to Equal Array Elements II",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    }
+  ]
+}

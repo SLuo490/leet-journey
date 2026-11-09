@@ -1,0 +1,13 @@
+{
+  "questionFrontendId": "172",
+  "titleSlug": "factorial-trailing-zeroes",
+  "questionTitle": "Factorial Trailing Zeroes",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    }
+  ]
+}

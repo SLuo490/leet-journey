@@ -1,0 +1,33 @@
+{
+  "questionFrontendId": "124",
+  "titleSlug": "binary-tree-maximum-path-sum",
+  "questionTitle": "Binary Tree Maximum Path Sum",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Tree",
+      "slug": "tree",
+      "translatedName": null
+    },
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Binary Tree",
+      "slug": "binary-tree",
+      "translatedName": null
+    },
+    {
+      "name": "DP on Trees",
+      "slug": "dp-on-trees",
+      "translatedName": null
+    }
+  ]
+}

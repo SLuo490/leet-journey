@@ -1,0 +1,48 @@
+{
+  "questionFrontendId": "692",
+  "titleSlug": "top-k-frequent-words",
+  "questionTitle": "Top K Frequent Words",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Trie",
+      "slug": "trie",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue",
+      "translatedName": null
+    },
+    {
+      "name": "Bucket Sort",
+      "slug": "bucket-sort",
+      "translatedName": null
+    },
+    {
+      "name": "Counting",
+      "slug": "counting",
+      "translatedName": null
+    }
+  ]
+}

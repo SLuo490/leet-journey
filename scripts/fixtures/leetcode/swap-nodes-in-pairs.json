@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "24",
+  "titleSlug": "swap-nodes-in-pairs",
+  "questionTitle": "Swap Nodes in Pairs",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Linked List",
+      "slug": "linked-list",
+      "translatedName": null
+    },
+    {
+      "name": "Recursion",
+      "slug": "recursion",
+      "translatedName": null
+    }
+  ]
+}

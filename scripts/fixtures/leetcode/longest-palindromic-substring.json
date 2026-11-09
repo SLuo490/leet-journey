@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "5",
+  "titleSlug": "longest-palindromic-substring",
+  "questionTitle": "Longest Palindromic Substring",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    },
+    {
+      "name": "Manacher",
+      "slug": "manacher",
+      "translatedName": null
+    }
+  ]
+}

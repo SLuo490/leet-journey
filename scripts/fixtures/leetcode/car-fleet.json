@@ -1,0 +1,28 @@
+{
+  "questionFrontendId": "853",
+  "titleSlug": "car-fleet",
+  "questionTitle": "Car Fleet",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Stack",
+      "slug": "stack",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    },
+    {
+      "name": "Monotonic Stack",
+      "slug": "monotonic-stack",
+      "translatedName": null
+    }
+  ]
+}

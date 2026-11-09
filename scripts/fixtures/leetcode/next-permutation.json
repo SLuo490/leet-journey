@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "31",
+  "titleSlug": "next-permutation",
+  "questionTitle": "Next Permutation",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers",
+      "translatedName": null
+    }
+  ]
+}

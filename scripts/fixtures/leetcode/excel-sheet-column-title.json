@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "168",
+  "titleSlug": "excel-sheet-column-title",
+  "questionTitle": "Excel Sheet Column Title",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Math",
+      "slug": "math",
+      "translatedName": null
+    },
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    }
+  ]
+}

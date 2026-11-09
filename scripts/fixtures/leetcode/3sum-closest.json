@@ -1,0 +1,23 @@
+{
+  "questionFrontendId": "16",
+  "titleSlug": "3sum-closest",
+  "questionTitle": "3Sum Closest",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Array",
+      "slug": "array",
+      "translatedName": null
+    },
+    {
+      "name": "Two Pointers",
+      "slug": "two-pointers",
+      "translatedName": null
+    },
+    {
+      "name": "Sorting",
+      "slug": "sorting",
+      "translatedName": null
+    }
+  ]
+}

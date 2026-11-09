@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "743",
+  "titleSlug": "network-delay-time",
+  "questionTitle": "Network Delay Time",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph",
+      "translatedName": null
+    },
+    {
+      "name": "Heap (Priority Queue)",
+      "slug": "heap-priority-queue",
+      "translatedName": null
+    },
+    {
+      "name": "Shortest Path",
+      "slug": "shortest-path",
+      "translatedName": null
+    },
+    {
+      "name": "Dijkstra's Algorithm",
+      "slug": "dijkstra",
+      "translatedName": null
+    }
+  ]
+}

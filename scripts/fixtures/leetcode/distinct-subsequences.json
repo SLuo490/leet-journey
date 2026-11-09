@@ -1,0 +1,18 @@
+{
+  "questionFrontendId": "115",
+  "titleSlug": "distinct-subsequences",
+  "questionTitle": "Distinct Subsequences",
+  "difficulty": "Hard",
+  "topicTags": [
+    {
+      "name": "String",
+      "slug": "string",
+      "translatedName": null
+    },
+    {
+      "name": "Dynamic Programming",
+      "slug": "dynamic-programming",
+      "translatedName": null
+    }
+  ]
+}

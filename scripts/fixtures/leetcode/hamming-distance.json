@@ -1,0 +1,13 @@
+{
+  "questionFrontendId": "461",
+  "titleSlug": "hamming-distance",
+  "questionTitle": "Hamming Distance",
+  "difficulty": "Easy",
+  "topicTags": [
+    {
+      "name": "Bit Manipulation",
+      "slug": "bit-manipulation",
+      "translatedName": null
+    }
+  ]
+}

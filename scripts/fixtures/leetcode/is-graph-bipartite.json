@@ -1,0 +1,38 @@
+{
+  "questionFrontendId": "785",
+  "titleSlug": "is-graph-bipartite",
+  "questionTitle": "Is Graph Bipartite?",
+  "difficulty": "Medium",
+  "topicTags": [
+    {
+      "name": "Depth-First Search",
+      "slug": "depth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Breadth-First Search",
+      "slug": "breadth-first-search",
+      "translatedName": null
+    },
+    {
+      "name": "Union-Find",
+      "slug": "union-find",
+      "translatedName": null
+    },
+    {
+      "name": "Graph Theory",
+      "slug": "graph",
+      "translatedName": null
+    },
+    {
+      "name": "Graph Coloring",
+      "slug": "graph-coloring",
+      "translatedName": null
+    },
+    {
+      "name": "Bipartite Graph",
+      "slug": "bipartite-graph",
+      "translatedName": null
+    }
+  ]
+}
