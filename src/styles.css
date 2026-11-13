@@ -73,7 +73,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font-body);
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
@@ -89,21 +89,21 @@ h3 {
   font-optical-sizing: auto;
   letter-spacing: -0.015em;
   line-height: 1.15;
-  margin: 0 0 8px;
+  margin: 0 0 10px;
 }
 
 h1 {
-  font-size: clamp(26px, 4.5vw, 33px);
+  font-size: clamp(28px, 5vw, 36px);
   font-weight: 700;
 }
 
 h2 {
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 650;
 }
 
 p {
-  margin: 0 0 12px;
+  margin: 0 0 14px;
 }
 
 a {
@@ -143,17 +143,17 @@ code {
 
 .shell {
   height: 100vh;
-  max-width: 880px;
+  max-width: 960px;
   margin: 0 auto;
-  padding: 0 1.25rem 72px;
+  padding: 0 1.5rem 88px;
 }
 
 .topbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
-  padding: 14px 0;
+  gap: 20px;
+  padding: 18px 0;
   position: sticky;
   top: 0;
   z-index: 10;
@@ -167,7 +167,7 @@ code {
   gap: 8px;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 16.5px;
+  font-size: 18px;
   letter-spacing: -0.01em;
   color: var(--ink);
 }
@@ -180,7 +180,7 @@ code {
 .topbar nav a {
   color: var(--ink-2);
   font-weight: 500;
-  font-size: 14px;
+  font-size: 15px;
   margin-left: 1.25rem;
   padding: 4px 1px;
   border-bottom: 2px solid transparent;
@@ -200,13 +200,13 @@ code {
 
 button {
   font-family: var(--font-body);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
   color: var(--ink);
   background: transparent;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  padding: 8px 16px;
+  padding: 9px 18px;
   cursor: pointer;
   margin: 2px;
 }
@@ -237,8 +237,8 @@ button.primary:hover {
 }
 
 button.btn-lg {
-  font-size: 15px;
-  padding: 12px 24px;
+  font-size: 16px;
+  padding: 13px 28px;
 }
 
 input,
@@ -248,7 +248,7 @@ textarea {
   background: var(--panel);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  padding: 8px 12px;
+  padding: 9px 14px;
 }
 
 input:focus-visible,
@@ -265,9 +265,9 @@ textarea {
 
 label {
   display: block;
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 500;
-  margin: 14px 0 6px;
+  margin: 18px 0 8px;
 }
 
 label .hint {
@@ -282,18 +282,18 @@ fieldset {
 }
 
 legend {
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 500;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 /* Radio rows (level tiers) */
 .radio-row {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 7px 10px;
-  margin: 0 -10px;
+  gap: 12px;
+  padding: 9px 12px;
+  margin: 0 -12px;
   border-radius: var(--radius);
   cursor: pointer;
 }
@@ -345,7 +345,7 @@ legend {
 .chip-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
 }
 
 .chip-grid .chip {
@@ -375,11 +375,11 @@ legend {
 .chip {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 2.5px 10px 2.5px 8px;
+  gap: 7px;
+  padding: 4px 12px 4px 10px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 500;
   line-height: 1.5;
   color: var(--ink);
@@ -430,9 +430,9 @@ legend {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 16px;
-  margin-top: 1.25rem;
-  margin-bottom: 1.25rem;
+  gap: 20px;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
 }
 
 .hero-head h1 {
@@ -442,7 +442,7 @@ legend {
 .legend {
   display: flex;
   gap: 16px;
-  font-size: 12.5px;
+  font-size: 13px;
   color: var(--ink-3);
 }
 
@@ -473,8 +473,8 @@ legend {
 
 .route-wrap {
   overflow-x: auto;
-  margin: 1.25rem -1.25rem;
-  padding: 4px 1.25rem;
+  margin: 1.75rem -1.5rem;
+  padding: 8px 1.5rem;
   scrollbar-width: thin;
 }
 
@@ -579,7 +579,7 @@ legend {
 
 .route-label {
   font-family: var(--font-body);
-  font-size: 10.5px;
+  font-size: 11.5px;
   fill: var(--ink-3);
 }
 
@@ -590,7 +590,7 @@ legend {
 
 .route-label .here {
   fill: var(--route);
-  font-size: 9.5px;
+  font-size: 10.5px;
 }
 
 .route-flag {
@@ -619,14 +619,14 @@ legend {
       200px,
       1.5fr
     );
-  margin-top: 1.25rem;
-  margin-bottom: 40px;
-  padding-top: 40px;
+  margin-top: 2rem;
+  margin-bottom: 56px;
+  padding-top: 56px;
   border-top: 1px solid var(--line);
 }
 
 .stat {
-  padding: 0 1.25rem;
+  padding: 0 1.5rem;
   border-left: 1px solid var(--line);
 }
 
@@ -638,7 +638,7 @@ legend {
 .stat-value {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 26px;
+  font-size: 30px;
   letter-spacing: -0.02em;
   line-height: 1.1;
 }
@@ -650,20 +650,20 @@ legend {
 
 .stat-value--date {
   font-family: var(--font-mono);
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 500;
 }
 
 .stat-label {
   display: block;
-  font-size: 12.5px;
+  font-size: 13px;
   color: var(--ink-2);
-  margin-top: 2px;
+  margin-top: 4px;
 }
 
 .meter {
-  height: 4px;
-  margin-top: 10px;
+  height: 5px;
+  margin-top: 12px;
   background: var(--line);
   border-radius: 2px;
   overflow: hidden;
@@ -679,9 +679,9 @@ legend {
 /* Solve-quality split: segmented bar + direct labels (legend). */
 .quality-bar {
   display: flex;
-  gap: 2px;
-  height: 6px;
-  margin-top: 10px;
+  gap: 3px;
+  height: 7px;
+  margin-top: 12px;
 }
 
 .quality-bar > i {
@@ -705,9 +705,9 @@ legend {
 .quality-legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 14px;
-  margin-top: 8px;
-  font-size: 12.5px;
+  gap: 6px 16px;
+  margin-top: 10px;
+  font-size: 13px;
   color: var(--ink-2);
 }
 
@@ -751,8 +751,8 @@ legend {
   border: 1px solid var(--line);
   border-left: 3px solid var(--medium);
   border-radius: var(--radius);
-  padding: 12px 16px;
-  margin: 18px 0;
+  padding: 14px 20px;
+  margin: 24px 0;
 }
 
 .banner.complete {
@@ -765,17 +765,17 @@ legend {
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 1.25rem 22px;
-  margin-bottom: 1.25rem;
-  margin-top: 1.25rem;
+  padding: 1.75rem 28px;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
 }
 
 .panel-head {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 12px;
-  margin-bottom: 14px;
+  gap: 16px;
+  margin-bottom: 18px;
 }
 
 .panel-head h2 {
@@ -784,13 +784,13 @@ legend {
 
 .panel-date {
   color: var(--ink-3);
-  font-size: 12.5px;
+  font-size: 13px;
 }
 
 .section-label {
-  font-size: 12.5px;
+  font-size: 13px;
   color: var(--ink-3);
-  margin: 14px 0 6px;
+  margin: 18px 0 8px;
 }
 
 .section-label:first-child {
@@ -802,8 +802,8 @@ legend {
 .problem-row {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 9px 12px;
+  gap: 12px;
+  padding: 11px 14px;
   border-radius: var(--radius);
   color: var(--ink);
   text-decoration: none;
@@ -821,13 +821,13 @@ legend {
 
 .problem-row .problem-id {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 13px;
   color: var(--ink-3);
 }
 
 .problem-row--next {
   border-left: 3px solid var(--route);
-  padding-left: 10px;
+  padding-left: 12px;
 }
 
 .problem-row--next .problem-title {
@@ -843,12 +843,12 @@ legend {
 .onboard-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 32px;
+  gap: 40px;
   align-items: start;
 }
 
 .onboard .btn-lg {
-  margin-top: 8px;
+  margin-top: 12px;
 }
 
 .preview-facts {
@@ -858,9 +858,9 @@ legend {
 }
 
 .preview-facts li {
-  padding: 5px 0;
+  padding: 7px 0;
   border-top: 1px solid var(--line);
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .preview-facts li:first-child {
@@ -877,36 +877,36 @@ legend {
   border-left: 3px solid var(--medium);
   background: var(--panel);
   border-radius: var(--radius);
-  padding: 10px 14px;
-  margin: 16px 0;
+  padding: 12px 18px;
+  margin: 24px 0;
 }
 
 /* ----------------------------------------------------------- topic view -- */
 
 .topic-head p {
   max-width: 62ch;
-  margin-bottom: 1.25rem;
+  margin-bottom: 2rem;
 }
 
 .topic-head h1 {
-  margin-top: 1.25rem;
-  margin-bottom: 1.25rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
 }
 
 .ramp-summary {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  margin: 12px 0 18px;
+  gap: 8px;
+  margin: 16px 0 24px;
 }
 
 .band-rule {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin: 14px 0 8px;
+  gap: 12px;
+  margin: 18px 0 10px;
   color: var(--ink-3);
-  font-size: 12.5px;
+  font-size: 13px;
 }
 
 .band-rule::after {
@@ -919,9 +919,9 @@ legend {
 
 .back-link {
   display: inline-block;
-  font-size: 13.5px;
+  font-size: 14px;
   color: var(--ink-2);
-  margin-bottom: 14px;
+  margin-bottom: 18px;
 }
 
 .back-link:hover {
@@ -931,19 +931,19 @@ legend {
 .problem-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 18px;
+  gap: 8px;
+  margin-bottom: 24px;
 }
 
 .leetcode-btn {
   display: inline-block;
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--paper);
   background: var(--route);
   border-radius: var(--radius);
-  padding: 12px 24px;
-  margin-bottom: 8px;
+  padding: 13px 28px;
+  margin-bottom: 10px;
 }
 
 .leetcode-btn:hover {
@@ -952,18 +952,18 @@ legend {
 }
 
 .controls {
-  margin: 18px 0;
+  margin: 24px 0;
 }
 
 .solved-line {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   flex-wrap: wrap;
 }
 
 .notes {
-  margin-top: 24px;
+  margin-top: 32px;
 }
 
 .notes label {
@@ -973,12 +973,12 @@ legend {
 .notes .save-row {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-top: 8px;
+  gap: 14px;
+  margin-top: 10px;
 }
 
 .saved-flash {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--easy);
 }
 
@@ -987,12 +987,12 @@ legend {
 .form-message {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 14px;
+  gap: 10px;
+  padding: 12px 18px;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  margin-bottom: 1.25rem;
+  margin-bottom: 2rem;
 }
 
 .form-message::before {
@@ -1007,7 +1007,7 @@ legend {
 /* -------------------------------------------------------------- loading -- */
 
 .loading {
-  padding: 48px;
+  padding: 64px;
   text-align: center;
   color: var(--ink-2);
 }
@@ -1029,11 +1029,11 @@ legend {
 
   .onboard-grid {
     grid-template-columns: 1fr;
-    gap: 1.25rem;
+    gap: 1.75rem;
   }
 
   .panel {
-    padding: 16px;
+    padding: 20px;
   }
 }
 
@@ -1044,7 +1044,7 @@ legend {
 
   .stat {
     border-left: none;
-    padding: 10px 0;
+    padding: 12px 0;
     border-top: 1px solid var(--line);
   }
 

@@ -15,7 +15,7 @@ every major topic, including Hard.
 
 - **User:** a beginner at algorithmic problem-solving, studying part-time (~2–10 h/week)
   over a horizon of 12+ months.
-- **Promise:** the app always answers *"what do I do today?"* with a stable,
+- **Promise:** the app always answers _"what do I do today?"_ with a stable,
   understandable path — and consolidates learning through spaced review rather than
   one-shot completion.
 - **Success:** the user follows the journey to its end (~600–900 curated problems,
@@ -25,6 +25,7 @@ every major topic, including Hard.
 ## 2. Goals / Non-Goals
 
 **Goals (v1):**
+
 - Personalized roadmap generation (time + level + weak areas → ordered plan with pacing).
 - Interactive journey: dashboard, topic map, problem pages, free navigation.
 - Progress tracking in the browser (4 states + solve quality + notes), fully offline.
@@ -32,11 +33,12 @@ every major topic, including Hard.
 - First-class JSON export/import; safe behavior through content refreshes.
 
 **Non-goals (v1 — designed-for, not built):**
+
 - Hints/solutions content layer (data fields reserved; hand-written hints for the
   frequency core is a v1.5 candidate).
 - Accounts, sync backend, multi-device (storage layer is swappable for a later sync story).
 - Streaks and time-spent tracking.
-- PWA installability (responsive layout *is* in scope — usable in a phone browser).
+- PWA installability (responsive layout _is_ in scope — usable in a phone browser).
 
 ## 3. Architecture
 
@@ -55,6 +57,7 @@ src/data/content.json (static, read-only input to the app)
 ```
 
 **Principles:**
+
 1. **Content is read-only.** The app never mutates it; refreshes are a deliberate
    dev-time act (import script → git diff → commit).
 2. **All smart logic is pure functions** — generator, review scheduler, drift detection —
@@ -70,43 +73,44 @@ src/data/content.json (static, read-only input to the app)
 ## 4. Data Model
 
 ```ts
-type Difficulty = 'Easy' | 'Medium' | 'Hard';
-type SolveQuality = 'clean' | 'hints' | 'solution';
-type ProblemState = 'not_started' | 'in_progress' | 'solved' | 'stuck';
+type Difficulty = "Easy" | "Medium" | "Hard";
+type SolveQuality = "clean" | "hints" | "solution";
+type ProblemState = "not_started" | "in_progress" | "solved" | "stuck";
 
 interface Topic {
-  id: string;                 // slug, e.g. 'sliding-window'
+  id: string; // slug, e.g. 'sliding-window'
   name: string;
-  pedagogicalOrder: number;   // fixed sequence position
-  prerequisites: string[];    // topic ids that should come first (mostly empty)
+  pedagogicalOrder: number; // fixed sequence position
+  prerequisites: string[]; // topic ids that should come first (mostly empty)
   description: string;
 }
 
-interface Problem {           // hydrated by the import script; read-only
-  id: number;                // LeetCode numeric id — the stable key (from the API's questionFrontendId)
-  slug: string;              // for the LeetCode URL
+interface Problem {
+  // hydrated by the import script; read-only
+  id: number; // LeetCode numeric id — the stable key (from the API's questionFrontendId)
+  slug: string; // for the LeetCode URL
   title: string;
   difficulty: Difficulty;
-  topics: string[];          // mapped from alfa-leetcode-api tags → our taxonomy
-  primaryTopic: string;      // ordering topic (see §5.4)
+  topics: string[]; // mapped from alfa-leetcode-api tags → our taxonomy
+  primaryTopic: string; // ordering topic (see §5.4)
   url: string;
-  hints: string[];           // reserved — empty in v1
-  solution: null;            // reserved — null in v1
+  hints: string[]; // reserved — empty in v1
+  solution: null; // reserved — null in v1
 }
 
 interface PlanInputs {
   hoursPerWeek: number;
-  deadline?: string;         // ISO date, optional
-  level: 0 | 1 | 2 | 3;      // see §6.2
-  weakAreas: string[];       // topic ids
+  deadline?: string; // ISO date, optional
+  level: 0 | 1 | 2 | 3; // see §6.2
+  weakAreas: string[]; // topic ids
 }
 
 interface Plan {
   id: string;
   createdAt: string;
   inputs: PlanInputs;
-  order: number[];           // problem ids, canonical sequence
-  weeklyTargets: number[];   // cumulative solved-count checkpoints per week
+  order: number[]; // problem ids, canonical sequence
+  weeklyTargets: number[]; // cumulative solved-count checkpoints per week
   projectedCompletion: string; // ISO date
 }
 
@@ -114,20 +118,20 @@ interface ProgressRecord {
   problemId: number;
   state: ProblemState;
   parked: boolean;
-  solveQuality?: SolveQuality;   // set when state becomes 'solved'
-  reviewCount: number;           // times resurfaced & re-attempted
+  solveQuality?: SolveQuality; // set when state becomes 'solved'
+  reviewCount: number; // times resurfaced & re-attempted
   lastTouchedAt: string;
-  stuckSince?: string;           // set when state becomes 'stuck'
+  stuckSince?: string; // set when state becomes 'stuck'
   parkedAt?: string;
-  graduatedAt?: string;          // terminal review state (see §8)
-  notes: string;                 // user's local notes — the irreplaceable data
+  graduatedAt?: string; // terminal review state (see §8)
+  notes: string; // user's local notes — the irreplaceable data
 }
 
 interface AppData {
-  contentVersion: string;    // stamp from content.json, for refresh awareness
-  plan: Plan | null;         // null until onboarding completes
+  contentVersion: string; // stamp from content.json, for refresh awareness
+  plan: Plan | null; // null until onboarding completes
   progress: Record<number, ProgressRecord>;
-  settings: { dailyReviewCap: number };   // default 5
+  settings: { dailyReviewCap: number }; // default 5
 }
 ```
 
@@ -165,6 +169,7 @@ portability/backup mechanism (see §9).
    removed/changed problems per §9; nothing else changes.
 
 ### 5.4 Primary-topic rule
+
 A problem may carry multiple tags, but the roadmap orders it under exactly **one**
 primary topic: first match in canonical topic priority, overridable per-problem in the
 curated list. The topic map shows each problem under exactly one topic — no
@@ -173,12 +178,14 @@ double-counting, so "topic complete" is unambiguous.
 ## 6. Generator (pure function: intake → Plan)
 
 ### 6.1 Inputs
+
 - **Time:** hours/week + optional deadline date.
 - **Level** (4-tier self-assessment): `0` true beginner · `1` solves Easies ·
   `2` some Mediums · `3` comfortable with Mediums.
 - **Weak areas:** multi-select from the topic taxonomy.
 
 ### 6.2 Algorithm
+
 1. Validate inputs.
 2. **Starting offset:** level tier maps to an offset into the canonical sequence (tier 0
    starts at zero; higher tiers skip ahead of warmups already mastered) — a single
@@ -195,6 +202,7 @@ double-counting, so "topic complete" is unambiguous.
 6. Emit `Plan`.
 
 ### 6.3 Re-pace (mid-journey)
+
 Re-running the generator recomputes order/pacing over **unsolved** problems with fresh
 inputs, producing a new `Plan`. **All `ProgressRecord`s are preserved and re-joined by
 ID** — progress is never lost; only the remainder re-paces. Triggered from settings, or
@@ -203,10 +211,12 @@ suggested by drift detection (§8.4).
 ## 7. Journey UX
 
 ### 7.1 Onboarding (first run only)
+
 Intake form (the three §6.1 inputs) → **plan preview** (topic order, projected
 completion, what week 1 looks like) → confirm → dashboard.
 
 ### 7.2 Dashboard
+
 - **Today view:** next-up problems in canonical order + review items due today (§8) +
   overall progress (X/Y solved, projected completion date).
 - **Topic map:** grid of topics with status (untouched / in-flight / complete); click
@@ -215,16 +225,19 @@ completion, what week 1 looks like) → confirm → dashboard.
   timers in v1).
 
 ### 7.3 Topic view
+
 Problems in ramp order with status chips; free navigation to any problem at any time —
-the canonical order *guides*, it does not *gate*. Out-of-order solves are tracked
+the canonical order _guides_, it does not _gate_. Out-of-order solves are tracked
 normally (they don't advance the main cursor, but they feed review signal).
 
 ### 7.4 Problem page
+
 Title, difficulty, topics, prominent **"Open on LeetCode"**, status controls
 (start / solve + quality picker / stuck / park), notes field, attempt history. The app
 is a map and a memory — not a solution manual (hints/solution fields reserved, §2).
 
 ### 7.5 Settings
+
 Export/import JSON · orphan cleanup (§9) · re-pace (§6.3) · content version display ·
 daily review cap.
 
@@ -232,14 +245,16 @@ daily review cap.
 
 - **Solved problems** resurface on spaced interval ladders weighted by solve quality
   (SM-2-lite):
-  | quality | ladder |
-  |---|---|
-  | clean | 1d → 3d → 7d → 14d → **graduated** |
-  | hints | 1d → 2d → 5d → 10d → 21d → **graduated** |
+
+  | quality  | ladder                                        |
+  | -------- | --------------------------------------------- |
+  | clean    | 1d → 3d → 7d → 14d → **graduated**            |
+  | hints    | 1d → 2d → 5d → 10d → 21d → **graduated**      |
   | solution | 1d → 1d → 3d → 7d → 14d → 30d → **graduated** |
 
   A clean re-solve accelerates the ladder; failing a review drops the problem back to
   `stuck`. **Graduated is terminal** — consolidated problems stop resurfacing.
+
 - **Stuck problems** resurface every ~3 days until solved or parked; the app
   **suggests parking** after 14 stuck-days without progress (user decides).
 - **Parked problems** resurface after ~28 days or at the next milestone (a milestone =
@@ -250,21 +265,22 @@ daily review cap.
   due-for-review (oldest first) > parked resurfaces.
 
 ### 8.4 Pace-drift detection
+
 When `projectedCompletion` (recomputed from actual pace) slips >20% past the plan's
 projection, a non-intrusive **banner** on the dashboard offers re-pace (§6.3).
 
 ## 9. Edge Cases & Invariants
 
-| Situation | Behavior |
-|---|---|
-| Browser data lost / new machine | First-class JSON **export/import**; import validates schema and on conflict *asks* rather than silently overwriting |
-| Content refreshed, problem removed | Orphan records **preserved** (notes included), hidden from dashboard, explicit cleanup in settings |
-| Difficulty/tags changed in content | Display follows content; history and notes stay intact |
-| Infeasible deadline at generation | Generator warns with the real number; user adjusts inputs |
-| Pace drift mid-journey | Banner + re-pace suggestion; **progress never lost, only the remainder re-paces** |
-| Stuck too long | Parking suggested at 14 days; parked items resurface on schedule |
-| Import script fails (endpoint changed) | Fails loudly; previous `content.json` untouched (atomic write) |
-| Every plan problem solved/graduated | Terminal "journey complete" state: full stats + one-click export of the whole journey (notes included) |
+| Situation                              | Behavior                                                                                                            |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Browser data lost / new machine        | First-class JSON **export/import**; import validates schema and on conflict _asks_ rather than silently overwriting |
+| Content refreshed, problem removed     | Orphan records **preserved** (notes included), hidden from dashboard, explicit cleanup in settings                  |
+| Difficulty/tags changed in content     | Display follows content; history and notes stay intact                                                              |
+| Infeasible deadline at generation      | Generator warns with the real number; user adjusts inputs                                                           |
+| Pace drift mid-journey                 | Banner + re-pace suggestion; **progress never lost, only the remainder re-paces**                                   |
+| Stuck too long                         | Parking suggested at 14 days; parked items resurface on schedule                                                    |
+| Import script fails (endpoint changed) | Fails loudly; previous `content.json` untouched (atomic write)                                                      |
+| Every plan problem solved/graduated    | Terminal "journey complete" state: full stats + one-click export of the whole journey (notes included)              |
 
 ## 10. Testing Strategy
 
@@ -279,20 +295,20 @@ projection, a non-intrusive **banner** on the dashboard offers re-pace (§6.3).
 
 ## 11. Decisions Log (from design interview, 2026-10-31)
 
-| # | Decision | Choice | Rationale (one line) |
-|---|---|---|---|
-| 1 | Artifact form | Web app + generator (B+D) | Roadmap as data lets generation and journey share one source of truth |
-| 2 | Mastery scope | Full mastery incl. Hard (~600–900 problems) | User's stated goal; 12+ month horizon accepted |
-| 3 | Content source | Import script (alfa-leetcode-api) → static JSON | Offline app; documented public API; fragility isolated to a dev-time tool |
-| 4 | Progress storage | Browser-only + export/import | No backend/accounts for a one-desk learning tool; backup is first-class |
-| 5 | Generator inputs | Time + level + weak areas | Level most changes the output; weak areas add targeted emphasis |
-| 6 | Roadmap behavior | Fixed order + review queue | Stable path answers "what now?"; adaptivity lives in the queue |
-| 7 | Curation | Hybrid frequency core + coverage fill | Must-know problems first; every topic gets a real ramp |
-| 8 | Status model | 4 states + solve quality | Quality is the signal that makes spaced review meaningful |
-| 9 | Problem page | Minimal + local notes | App is a map, not a solution manual; hints/solutions reserved |
-| 10 | Stuck escape valve | Parking w/ auto-suggestion at 14d | Move on without guilt; nothing forgotten |
-| 11 | Out-of-order solves | Allowed, guided default | Curiosity is a learning engine; roadmap guides, doesn't gate |
-| 12 | Dashboard | Today view + topic map + quality split | The map is the heart of the roadmap mental model |
-| 13 | Pace drift | Detect >20% slip → suggest re-pace | Plans that silently rot get abandoned; progress preserved |
-| 14 | Content refresh | Orphan preservation, never silent delete | Notes are irreplaceable; metadata is re-fetchable |
-| 15 | Tech stack | React + Vite + TypeScript | User preference; zero-backend static deployment |
+| #   | Decision            | Choice                                          | Rationale (one line)                                                      |
+| --- | ------------------- | ----------------------------------------------- | ------------------------------------------------------------------------- |
+| 1   | Artifact form       | Web app + generator (B+D)                       | Roadmap as data lets generation and journey share one source of truth     |
+| 2   | Mastery scope       | Full mastery incl. Hard (~600–900 problems)     | User's stated goal; 12+ month horizon accepted                            |
+| 3   | Content source      | Import script (alfa-leetcode-api) → static JSON | Offline app; documented public API; fragility isolated to a dev-time tool |
+| 4   | Progress storage    | Browser-only + export/import                    | No backend/accounts for a one-desk learning tool; backup is first-class   |
+| 5   | Generator inputs    | Time + level + weak areas                       | Level most changes the output; weak areas add targeted emphasis           |
+| 6   | Roadmap behavior    | Fixed order + review queue                      | Stable path answers "what now?"; adaptivity lives in the queue            |
+| 7   | Curation            | Hybrid frequency core + coverage fill           | Must-know problems first; every topic gets a real ramp                    |
+| 8   | Status model        | 4 states + solve quality                        | Quality is the signal that makes spaced review meaningful                 |
+| 9   | Problem page        | Minimal + local notes                           | App is a map, not a solution manual; hints/solutions reserved             |
+| 10  | Stuck escape valve  | Parking w/ auto-suggestion at 14d               | Move on without guilt; nothing forgotten                                  |
+| 11  | Out-of-order solves | Allowed, guided default                         | Curiosity is a learning engine; roadmap guides, doesn't gate              |
+| 12  | Dashboard           | Today view + topic map + quality split          | The map is the heart of the roadmap mental model                          |
+| 13  | Pace drift          | Detect >20% slip → suggest re-pace              | Plans that silently rot get abandoned; progress preserved                 |
+| 14  | Content refresh     | Orphan preservation, never silent delete        | Notes are irreplaceable; metadata is re-fetchable                         |
+| 15  | Tech stack          | React + Vite + TypeScript                       | User preference; zero-backend static deployment                           |

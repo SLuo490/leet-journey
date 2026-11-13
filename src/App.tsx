@@ -20,7 +20,13 @@ function Home() {
 function Brand() {
   return (
     <span className="brand">
-      <svg className="brand-glyph" width="20" height="14" viewBox="0 0 32 22" aria-hidden="true">
+      <svg
+        className="brand-glyph"
+        width="20"
+        height="14"
+        viewBox="0 0 32 22"
+        aria-hidden="true"
+      >
         <path
           d="M2 15 C 8 15, 8 6, 14 6 S 20 15, 26 15"
           fill="none"
