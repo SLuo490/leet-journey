@@ -229,7 +229,10 @@ function parseQuestion(payload, expectedSlug) {
       `problem ${expectedSlug}: unexpected difficulty "${payload.difficulty}"`,
     );
   }
-  if (typeof payload.questionTitle !== "string" || payload.questionTitle.length === 0) {
+  if (
+    typeof payload.questionTitle !== "string" ||
+    payload.questionTitle.length === 0
+  ) {
     throw new Error(`problem ${expectedSlug}: missing questionTitle`);
   }
   return {
@@ -249,8 +252,7 @@ export function buildContent(curated, fetched) {
   const topics = curated.topics;
   const problems = curated.problems.map((entry) => {
     const f = fetched[entry.slug];
-    if (!f)
-      throw new Error(`missing hydrated metadata for ${entry.slug}`);
+    if (!f) throw new Error(`missing hydrated metadata for ${entry.slug}`);
     return {
       id: f.id,
       slug: f.slug,
@@ -306,8 +308,7 @@ export async function runImport(opts = {}) {
     fetched[entry.slug] = await fetchQuestion(entry.slug, {
       fixture: Boolean(opts.fixture),
     });
-    if (!opts.fixture)
-      await new Promise((r) => setTimeout(r, 250)); // be polite to the hosted service
+    if (!opts.fixture) await new Promise((r) => setTimeout(r, 250)); // be polite to the hosted service
   }
 
   const { topics, problems } = buildContent(curated, fetched);

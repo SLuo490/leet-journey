@@ -19,27 +19,21 @@
       "id": "two-pointers",
       "name": "Two Pointers",
       "pedagogicalOrder": 3,
-      "prerequisites": [
-        "arrays-hashing"
-      ],
+      "prerequisites": ["arrays-hashing"],
       "description": "Opposite/same-direction pointers to shrink search space in O(n)."
     },
     {
       "id": "sliding-window",
       "name": "Sliding Window",
       "pedagogicalOrder": 4,
-      "prerequisites": [
-        "two-pointers"
-      ],
+      "prerequisites": ["two-pointers"],
       "description": "Variable-length windows over contiguous subarrays/strings."
     },
     {
       "id": "prefix-sum",
       "name": "Prefix Sum",
       "pedagogicalOrder": 5,
-      "prerequisites": [
-        "arrays-hashing"
-      ],
+      "prerequisites": ["arrays-hashing"],
       "description": "Cumulative sums to answer range queries in O(1)."
     },
     {
@@ -88,9 +82,7 @@
       "id": "tries",
       "name": "Tries",
       "pedagogicalOrder": 12,
-      "prerequisites": [
-        "strings"
-      ],
+      "prerequisites": ["strings"],
       "description": "Prefix trees for string-set problems."
     },
     {
@@ -104,9 +96,7 @@
       "id": "dp-advanced",
       "name": "Dynamic Programming II",
       "pedagogicalOrder": 14,
-      "prerequisites": [
-        "dp-fundamentals"
-      ],
+      "prerequisites": ["dp-fundamentals"],
       "description": "Sequences, intervals, state compression, DP + other structures."
     },
     {
@@ -120,9 +110,7 @@
       "id": "union-find",
       "name": "Union-Find",
       "pedagogicalOrder": 16,
-      "prerequisites": [
-        "graphs"
-      ],
+      "prerequisites": ["graphs"],
       "description": "Connected components with near-constant unions."
     },
     {
@@ -160,9 +148,7 @@
       "slug": "two-sum",
       "title": "Two Sum",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing"
-      ],
+      "topics": ["arrays-hashing"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/two-sum/",
       "hints": [],
@@ -173,10 +159,7 @@
       "slug": "add-two-numbers",
       "title": "Add Two Numbers",
       "difficulty": "Medium",
-      "topics": [
-        "linked-lists",
-        "math"
-      ],
+      "topics": ["linked-lists", "math"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/add-two-numbers/",
       "hints": [],
@@ -187,11 +170,7 @@
       "slug": "longest-substring-without-repeating-characters",
       "title": "Longest Substring Without Repeating Characters",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "sliding-window"
-      ],
+      "topics": ["arrays-hashing", "strings", "sliding-window"],
       "primaryTopic": "sliding-window",
       "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
       "hints": [],
@@ -202,10 +181,7 @@
       "slug": "median-of-two-sorted-arrays",
       "title": "Median of Two Sorted Arrays",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
       "hints": [],
@@ -216,11 +192,7 @@
       "slug": "longest-palindromic-substring",
       "title": "Longest Palindromic Substring",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "two-pointers",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "two-pointers", "dp-fundamentals"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/longest-palindromic-substring/",
       "hints": [],
@@ -231,9 +203,7 @@
       "slug": "zigzag-conversion",
       "title": "Zigzag Conversion",
       "difficulty": "Medium",
-      "topics": [
-        "strings"
-      ],
+      "topics": ["strings"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/zigzag-conversion/",
       "hints": [],
@@ -244,9 +214,7 @@
       "slug": "reverse-integer",
       "title": "Reverse Integer",
       "difficulty": "Medium",
-      "topics": [
-        "math"
-      ],
+      "topics": ["math"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/reverse-integer/",
       "hints": [],
@@ -257,10 +225,7 @@
       "slug": "regular-expression-matching",
       "title": "Regular Expression Matching",
       "difficulty": "Hard",
-      "topics": [
-        "strings",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "dp-fundamentals"],
       "primaryTopic": "dp-advanced",
       "url": "https://leetcode.com/problems/regular-expression-matching/",
       "hints": [],
@@ -271,10 +236,7 @@
       "slug": "container-with-most-water",
       "title": "Container With Most Water",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers"
-      ],
+      "topics": ["arrays-hashing", "two-pointers"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/container-with-most-water/",
       "hints": [],
@@ -285,11 +247,7 @@
       "slug": "integer-to-roman",
       "title": "Integer to Roman",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "strings", "math"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/integer-to-roman/",
       "hints": [],
@@ -300,11 +258,7 @@
       "slug": "roman-to-integer",
       "title": "Roman to Integer",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "strings", "math"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/roman-to-integer/",
       "hints": [],
@@ -315,11 +269,7 @@
       "slug": "longest-common-prefix",
       "title": "Longest Common Prefix",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "tries"
-      ],
+      "topics": ["arrays-hashing", "strings", "tries"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/longest-common-prefix/",
       "hints": [],
@@ -330,10 +280,7 @@
       "slug": "3sum",
       "title": "3Sum",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers"
-      ],
+      "topics": ["arrays-hashing", "two-pointers"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/3sum/",
       "hints": [],
@@ -344,10 +291,7 @@
       "slug": "3sum-closest",
       "title": "3Sum Closest",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers"
-      ],
+      "topics": ["arrays-hashing", "two-pointers"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/3sum-closest/",
       "hints": [],
@@ -358,11 +302,7 @@
       "slug": "letter-combinations-of-a-phone-number",
       "title": "Letter Combinations of a Phone Number",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "backtracking"
-      ],
+      "topics": ["arrays-hashing", "strings", "backtracking"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
       "hints": [],
@@ -373,10 +313,7 @@
       "slug": "4sum",
       "title": "4Sum",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers"
-      ],
+      "topics": ["arrays-hashing", "two-pointers"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/4sum/",
       "hints": [],
@@ -387,10 +324,7 @@
       "slug": "remove-nth-node-from-end-of-list",
       "title": "Remove Nth Node From End of List",
       "difficulty": "Medium",
-      "topics": [
-        "two-pointers",
-        "linked-lists"
-      ],
+      "topics": ["two-pointers", "linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
       "hints": [],
@@ -401,10 +335,7 @@
       "slug": "valid-parentheses",
       "title": "Valid Parentheses",
       "difficulty": "Easy",
-      "topics": [
-        "strings",
-        "stacks-queues"
-      ],
+      "topics": ["strings", "stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/valid-parentheses/",
       "hints": [],
@@ -415,9 +346,7 @@
       "slug": "merge-two-sorted-lists",
       "title": "Merge Two Sorted Lists",
       "difficulty": "Easy",
-      "topics": [
-        "linked-lists"
-      ],
+      "topics": ["linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
       "hints": [],
@@ -428,11 +357,7 @@
       "slug": "generate-parentheses",
       "title": "Generate Parentheses",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "backtracking",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "backtracking", "dp-fundamentals"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/generate-parentheses/",
       "hints": [],
@@ -443,10 +368,7 @@
       "slug": "merge-k-sorted-lists",
       "title": "Merge k Sorted Lists",
       "difficulty": "Hard",
-      "topics": [
-        "linked-lists",
-        "heaps"
-      ],
+      "topics": ["linked-lists", "heaps"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
       "hints": [],
@@ -457,9 +379,7 @@
       "slug": "swap-nodes-in-pairs",
       "title": "Swap Nodes in Pairs",
       "difficulty": "Medium",
-      "topics": [
-        "linked-lists"
-      ],
+      "topics": ["linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
       "hints": [],
@@ -470,10 +390,7 @@
       "slug": "remove-duplicates-from-sorted-array",
       "title": "Remove Duplicates from Sorted Array",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers"
-      ],
+      "topics": ["arrays-hashing", "two-pointers"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
       "hints": [],
@@ -484,10 +401,7 @@
       "slug": "next-permutation",
       "title": "Next Permutation",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers"
-      ],
+      "topics": ["arrays-hashing", "two-pointers"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/next-permutation/",
       "hints": [],
@@ -498,11 +412,7 @@
       "slug": "longest-valid-parentheses",
       "title": "Longest Valid Parentheses",
       "difficulty": "Hard",
-      "topics": [
-        "strings",
-        "stacks-queues",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "stacks-queues", "dp-fundamentals"],
       "primaryTopic": "dp-advanced",
       "url": "https://leetcode.com/problems/longest-valid-parentheses/",
       "hints": [],
@@ -513,10 +423,7 @@
       "slug": "search-in-rotated-sorted-array",
       "title": "Search in Rotated Sorted Array",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
       "hints": [],
@@ -527,10 +434,7 @@
       "slug": "find-first-and-last-position-of-element-in-sorted-array",
       "title": "Find First and Last Position of Element in Sorted Array",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
       "hints": [],
@@ -541,10 +445,7 @@
       "slug": "sudoku-solver",
       "title": "Sudoku Solver",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "backtracking"
-      ],
+      "topics": ["arrays-hashing", "backtracking"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/sudoku-solver/",
       "hints": [],
@@ -555,10 +456,7 @@
       "slug": "combination-sum",
       "title": "Combination Sum",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "backtracking"
-      ],
+      "topics": ["arrays-hashing", "backtracking"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/combination-sum/",
       "hints": [],
@@ -569,10 +467,7 @@
       "slug": "combination-sum-ii",
       "title": "Combination Sum II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "backtracking"
-      ],
+      "topics": ["arrays-hashing", "backtracking"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/combination-sum-ii/",
       "hints": [],
@@ -599,10 +494,7 @@
       "slug": "multiply-strings",
       "title": "Multiply Strings",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "math"
-      ],
+      "topics": ["strings", "math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/multiply-strings/",
       "hints": [],
@@ -613,10 +505,7 @@
       "slug": "jump-game-ii",
       "title": "Jump Game II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/jump-game-ii/",
       "hints": [],
@@ -627,10 +516,7 @@
       "slug": "permutations",
       "title": "Permutations",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "backtracking"
-      ],
+      "topics": ["arrays-hashing", "backtracking"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/permutations/",
       "hints": [],
@@ -641,10 +527,7 @@
       "slug": "permutations-ii",
       "title": "Permutations II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "backtracking"
-      ],
+      "topics": ["arrays-hashing", "backtracking"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/permutations-ii/",
       "hints": [],
@@ -655,10 +538,7 @@
       "slug": "group-anagrams",
       "title": "Group Anagrams",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings"
-      ],
+      "topics": ["arrays-hashing", "strings"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/group-anagrams/",
       "hints": [],
@@ -669,9 +549,7 @@
       "slug": "powx-n",
       "title": "Pow(x, n)",
       "difficulty": "Medium",
-      "topics": [
-        "math"
-      ],
+      "topics": ["math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/powx-n/",
       "hints": [],
@@ -682,10 +560,7 @@
       "slug": "n-queens",
       "title": "N-Queens",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "backtracking"
-      ],
+      "topics": ["arrays-hashing", "backtracking"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/n-queens/",
       "hints": [],
@@ -696,10 +571,7 @@
       "slug": "maximum-subarray",
       "title": "Maximum Subarray",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/maximum-subarray/",
       "hints": [],
@@ -710,10 +582,7 @@
       "slug": "jump-game",
       "title": "Jump Game",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/jump-game/",
       "hints": [],
@@ -724,9 +593,7 @@
       "slug": "merge-intervals",
       "title": "Merge Intervals",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing"
-      ],
+      "topics": ["arrays-hashing"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/merge-intervals/",
       "hints": [],
@@ -737,9 +604,7 @@
       "slug": "insert-interval",
       "title": "Insert Interval",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing"
-      ],
+      "topics": ["arrays-hashing"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/insert-interval/",
       "hints": [],
@@ -750,10 +615,7 @@
       "slug": "rotate-list",
       "title": "Rotate List",
       "difficulty": "Medium",
-      "topics": [
-        "two-pointers",
-        "linked-lists"
-      ],
+      "topics": ["two-pointers", "linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/rotate-list/",
       "hints": [],
@@ -764,10 +626,7 @@
       "slug": "unique-paths",
       "title": "Unique Paths",
       "difficulty": "Medium",
-      "topics": [
-        "dp-fundamentals",
-        "math"
-      ],
+      "topics": ["dp-fundamentals", "math"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/unique-paths/",
       "hints": [],
@@ -778,10 +637,7 @@
       "slug": "minimum-path-sum",
       "title": "Minimum Path Sum",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/minimum-path-sum/",
       "hints": [],
@@ -792,11 +648,7 @@
       "slug": "add-binary",
       "title": "Add Binary",
       "difficulty": "Easy",
-      "topics": [
-        "strings",
-        "bits",
-        "math"
-      ],
+      "topics": ["strings", "bits", "math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/add-binary/",
       "hints": [],
@@ -807,10 +659,7 @@
       "slug": "text-justification",
       "title": "Text Justification",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "strings"
-      ],
+      "topics": ["arrays-hashing", "strings"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/text-justification/",
       "hints": [],
@@ -821,10 +670,7 @@
       "slug": "sqrtx",
       "title": "Sqrt(x)",
       "difficulty": "Easy",
-      "topics": [
-        "binary-search",
-        "math"
-      ],
+      "topics": ["binary-search", "math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/sqrtx/",
       "hints": [],
@@ -835,10 +681,7 @@
       "slug": "climbing-stairs",
       "title": "Climbing Stairs",
       "difficulty": "Easy",
-      "topics": [
-        "dp-fundamentals",
-        "math"
-      ],
+      "topics": ["dp-fundamentals", "math"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/climbing-stairs/",
       "hints": [],
@@ -849,10 +692,7 @@
       "slug": "simplify-path",
       "title": "Simplify Path",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "stacks-queues"
-      ],
+      "topics": ["strings", "stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/simplify-path/",
       "hints": [],
@@ -863,10 +703,7 @@
       "slug": "edit-distance",
       "title": "Edit Distance",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "dp-fundamentals"],
       "primaryTopic": "dp-advanced",
       "url": "https://leetcode.com/problems/edit-distance/",
       "hints": [],
@@ -877,10 +714,7 @@
       "slug": "search-a-2d-matrix",
       "title": "Search a 2D Matrix",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/search-a-2d-matrix/",
       "hints": [],
@@ -891,10 +725,7 @@
       "slug": "sort-colors",
       "title": "Sort Colors",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers"
-      ],
+      "topics": ["arrays-hashing", "two-pointers"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/sort-colors/",
       "hints": [],
@@ -905,11 +736,7 @@
       "slug": "minimum-window-substring",
       "title": "Minimum Window Substring",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "sliding-window"
-      ],
+      "topics": ["arrays-hashing", "strings", "sliding-window"],
       "primaryTopic": "sliding-window",
       "url": "https://leetcode.com/problems/minimum-window-substring/",
       "hints": [],
@@ -920,11 +747,7 @@
       "slug": "subsets",
       "title": "Subsets",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "backtracking",
-        "bits"
-      ],
+      "topics": ["arrays-hashing", "backtracking", "bits"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/subsets/",
       "hints": [],
@@ -935,12 +758,7 @@
       "slug": "word-search",
       "title": "Word Search",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "backtracking",
-        "graphs"
-      ],
+      "topics": ["arrays-hashing", "strings", "backtracking", "graphs"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/word-search/",
       "hints": [],
@@ -951,10 +769,7 @@
       "slug": "largest-rectangle-in-histogram",
       "title": "Largest Rectangle in Histogram",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "stacks-queues"
-      ],
+      "topics": ["arrays-hashing", "stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
       "hints": [],
@@ -965,10 +780,7 @@
       "slug": "partition-list",
       "title": "Partition List",
       "difficulty": "Medium",
-      "topics": [
-        "two-pointers",
-        "linked-lists"
-      ],
+      "topics": ["two-pointers", "linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/partition-list/",
       "hints": [],
@@ -979,10 +791,7 @@
       "slug": "merge-sorted-array",
       "title": "Merge Sorted Array",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers"
-      ],
+      "topics": ["arrays-hashing", "two-pointers"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/merge-sorted-array/",
       "hints": [],
@@ -993,11 +802,7 @@
       "slug": "subsets-ii",
       "title": "Subsets II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "backtracking",
-        "bits"
-      ],
+      "topics": ["arrays-hashing", "backtracking", "bits"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/subsets-ii/",
       "hints": [],
@@ -1008,10 +813,7 @@
       "slug": "decode-ways",
       "title": "Decode Ways",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/decode-ways/",
       "hints": [],
@@ -1022,9 +824,7 @@
       "slug": "reverse-linked-list-ii",
       "title": "Reverse Linked List II",
       "difficulty": "Medium",
-      "topics": [
-        "linked-lists"
-      ],
+      "topics": ["linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/reverse-linked-list-ii/",
       "hints": [],
@@ -1035,11 +835,7 @@
       "slug": "binary-tree-inorder-traversal",
       "title": "Binary Tree Inorder Traversal",
       "difficulty": "Easy",
-      "topics": [
-        "stacks-queues",
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["stacks-queues", "trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
       "hints": [],
@@ -1050,10 +846,7 @@
       "slug": "interleaving-string",
       "title": "Interleaving String",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "dp-fundamentals"],
       "primaryTopic": "dp-advanced",
       "url": "https://leetcode.com/problems/interleaving-string/",
       "hints": [],
@@ -1064,10 +857,7 @@
       "slug": "validate-binary-search-tree",
       "title": "Validate Binary Search Tree",
       "difficulty": "Medium",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/validate-binary-search-tree/",
       "hints": [],
@@ -1078,10 +868,7 @@
       "slug": "symmetric-tree",
       "title": "Symmetric Tree",
       "difficulty": "Easy",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/symmetric-tree/",
       "hints": [],
@@ -1092,10 +879,7 @@
       "slug": "binary-tree-level-order-traversal",
       "title": "Binary Tree Level Order Traversal",
       "difficulty": "Medium",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
       "hints": [],
@@ -1106,10 +890,7 @@
       "slug": "maximum-depth-of-binary-tree",
       "title": "Maximum Depth of Binary Tree",
       "difficulty": "Easy",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
       "hints": [],
@@ -1120,10 +901,7 @@
       "slug": "balanced-binary-tree",
       "title": "Balanced Binary Tree",
       "difficulty": "Easy",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/balanced-binary-tree/",
       "hints": [],
@@ -1134,12 +912,7 @@
       "slug": "flatten-binary-tree-to-linked-list",
       "title": "Flatten Binary Tree to Linked List",
       "difficulty": "Medium",
-      "topics": [
-        "stacks-queues",
-        "linked-lists",
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["stacks-queues", "linked-lists", "trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
       "hints": [],
@@ -1150,10 +923,7 @@
       "slug": "distinct-subsequences",
       "title": "Distinct Subsequences",
       "difficulty": "Hard",
-      "topics": [
-        "strings",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "dp-fundamentals"],
       "primaryTopic": "dp-advanced",
       "url": "https://leetcode.com/problems/distinct-subsequences/",
       "hints": [],
@@ -1164,10 +934,7 @@
       "slug": "best-time-to-buy-and-sell-stock",
       "title": "Best Time to Buy and Sell Stock",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
       "hints": [],
@@ -1178,10 +945,7 @@
       "slug": "best-time-to-buy-and-sell-stock-ii",
       "title": "Best Time to Buy and Sell Stock II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
       "hints": [],
@@ -1192,11 +956,7 @@
       "slug": "binary-tree-maximum-path-sum",
       "title": "Binary Tree Maximum Path Sum",
       "difficulty": "Hard",
-      "topics": [
-        "trees-bst",
-        "dp-fundamentals",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "dp-fundamentals", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
       "hints": [],
@@ -1207,10 +967,7 @@
       "slug": "valid-palindrome",
       "title": "Valid Palindrome",
       "difficulty": "Easy",
-      "topics": [
-        "strings",
-        "two-pointers"
-      ],
+      "topics": ["strings", "two-pointers"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/valid-palindrome/",
       "hints": [],
@@ -1221,12 +978,7 @@
       "slug": "word-ladder-ii",
       "title": "Word Ladder II",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "backtracking",
-        "graphs"
-      ],
+      "topics": ["arrays-hashing", "strings", "backtracking", "graphs"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/word-ladder-ii/",
       "hints": [],
@@ -1237,11 +989,7 @@
       "slug": "word-ladder",
       "title": "Word Ladder",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "graphs"
-      ],
+      "topics": ["arrays-hashing", "strings", "graphs"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/word-ladder/",
       "hints": [],
@@ -1252,10 +1000,7 @@
       "slug": "longest-consecutive-sequence",
       "title": "Longest Consecutive Sequence",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "union-find"
-      ],
+      "topics": ["arrays-hashing", "union-find"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
       "hints": [],
@@ -1266,11 +1011,7 @@
       "slug": "surrounded-regions",
       "title": "Surrounded Regions",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["arrays-hashing", "graphs", "union-find"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/surrounded-regions/",
       "hints": [],
@@ -1281,11 +1022,7 @@
       "slug": "palindrome-partitioning",
       "title": "Palindrome Partitioning",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "backtracking",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "backtracking", "dp-fundamentals"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/palindrome-partitioning/",
       "hints": [],
@@ -1296,10 +1033,7 @@
       "slug": "clone-graph",
       "title": "Clone Graph",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "graphs"
-      ],
+      "topics": ["arrays-hashing", "graphs"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/clone-graph/",
       "hints": [],
@@ -1310,9 +1044,7 @@
       "slug": "candy",
       "title": "Candy",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing"
-      ],
+      "topics": ["arrays-hashing"],
       "primaryTopic": "prefix-sum",
       "url": "https://leetcode.com/problems/candy/",
       "hints": [],
@@ -1323,10 +1055,7 @@
       "slug": "single-number",
       "title": "Single Number",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "bits"
-      ],
+      "topics": ["arrays-hashing", "bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/single-number/",
       "hints": [],
@@ -1337,10 +1066,7 @@
       "slug": "single-number-ii",
       "title": "Single Number II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "bits"
-      ],
+      "topics": ["arrays-hashing", "bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/single-number-ii/",
       "hints": [],
@@ -1351,10 +1077,7 @@
       "slug": "copy-list-with-random-pointer",
       "title": "Copy List with Random Pointer",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "linked-lists"
-      ],
+      "topics": ["arrays-hashing", "linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
       "hints": [],
@@ -1365,11 +1088,7 @@
       "slug": "linked-list-cycle",
       "title": "Linked List Cycle",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers",
-        "linked-lists"
-      ],
+      "topics": ["arrays-hashing", "two-pointers", "linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/linked-list-cycle/",
       "hints": [],
@@ -1380,11 +1099,7 @@
       "slug": "reorder-list",
       "title": "Reorder List",
       "difficulty": "Medium",
-      "topics": [
-        "two-pointers",
-        "stacks-queues",
-        "linked-lists"
-      ],
+      "topics": ["two-pointers", "stacks-queues", "linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/reorder-list/",
       "hints": [],
@@ -1395,10 +1110,7 @@
       "slug": "lru-cache",
       "title": "LRU Cache",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "linked-lists"
-      ],
+      "topics": ["arrays-hashing", "linked-lists"],
       "primaryTopic": "misc-advanced",
       "url": "https://leetcode.com/problems/lru-cache/",
       "hints": [],
@@ -1409,10 +1121,7 @@
       "slug": "max-points-on-a-line",
       "title": "Max Points on a Line",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "math"],
       "primaryTopic": "misc-advanced",
       "url": "https://leetcode.com/problems/max-points-on-a-line/",
       "hints": [],
@@ -1423,11 +1132,7 @@
       "slug": "evaluate-reverse-polish-notation",
       "title": "Evaluate Reverse Polish Notation",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "stacks-queues",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "stacks-queues", "math"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
       "hints": [],
@@ -1438,10 +1143,7 @@
       "slug": "reverse-words-in-a-string",
       "title": "Reverse Words in a String",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "two-pointers"
-      ],
+      "topics": ["strings", "two-pointers"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
       "hints": [],
@@ -1452,10 +1154,7 @@
       "slug": "maximum-product-subarray",
       "title": "Maximum Product Subarray",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/maximum-product-subarray/",
       "hints": [],
@@ -1466,10 +1165,7 @@
       "slug": "find-minimum-in-rotated-sorted-array",
       "title": "Find Minimum in Rotated Sorted Array",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
       "hints": [],
@@ -1480,10 +1176,7 @@
       "slug": "find-minimum-in-rotated-sorted-array-ii",
       "title": "Find Minimum in Rotated Sorted Array II",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/",
       "hints": [],
@@ -1494,9 +1187,7 @@
       "slug": "min-stack",
       "title": "Min Stack",
       "difficulty": "Medium",
-      "topics": [
-        "stacks-queues"
-      ],
+      "topics": ["stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/min-stack/",
       "hints": [],
@@ -1507,11 +1198,7 @@
       "slug": "intersection-of-two-linked-lists",
       "title": "Intersection of Two Linked Lists",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers",
-        "linked-lists"
-      ],
+      "topics": ["arrays-hashing", "two-pointers", "linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
       "hints": [],
@@ -1522,11 +1209,7 @@
       "slug": "two-sum-ii-input-array-is-sorted",
       "title": "Two Sum II - Input Array Is Sorted",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "two-pointers", "binary-search"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
       "hints": [],
@@ -1537,10 +1220,7 @@
       "slug": "excel-sheet-column-title",
       "title": "Excel Sheet Column Title",
       "difficulty": "Easy",
-      "topics": [
-        "strings",
-        "math"
-      ],
+      "topics": ["strings", "math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/excel-sheet-column-title/",
       "hints": [],
@@ -1551,9 +1231,7 @@
       "slug": "majority-element",
       "title": "Majority Element",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing"
-      ],
+      "topics": ["arrays-hashing"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/majority-element/",
       "hints": [],
@@ -1564,9 +1242,7 @@
       "slug": "factorial-trailing-zeroes",
       "title": "Factorial Trailing Zeroes",
       "difficulty": "Medium",
-      "topics": [
-        "math"
-      ],
+      "topics": ["math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/factorial-trailing-zeroes/",
       "hints": [],
@@ -1577,10 +1253,7 @@
       "slug": "best-time-to-buy-and-sell-stock-iv",
       "title": "Best Time to Buy and Sell Stock IV",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
       "hints": [],
@@ -1591,9 +1264,7 @@
       "slug": "reverse-bits",
       "title": "Reverse Bits",
       "difficulty": "Easy",
-      "topics": [
-        "bits"
-      ],
+      "topics": ["bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/reverse-bits/",
       "hints": [],
@@ -1604,9 +1275,7 @@
       "slug": "number-of-1-bits",
       "title": "Number of 1 Bits",
       "difficulty": "Easy",
-      "topics": [
-        "bits"
-      ],
+      "topics": ["bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/number-of-1-bits/",
       "hints": [],
@@ -1617,10 +1286,7 @@
       "slug": "house-robber",
       "title": "House Robber",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/house-robber/",
       "hints": [],
@@ -1631,10 +1297,7 @@
       "slug": "binary-tree-right-side-view",
       "title": "Binary Tree Right Side View",
       "difficulty": "Medium",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
       "hints": [],
@@ -1645,11 +1308,7 @@
       "slug": "number-of-islands",
       "title": "Number of Islands",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["arrays-hashing", "graphs", "union-find"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/number-of-islands/",
       "hints": [],
@@ -1660,9 +1319,7 @@
       "slug": "bitwise-and-of-numbers-range",
       "title": "Bitwise AND of Numbers Range",
       "difficulty": "Medium",
-      "topics": [
-        "bits"
-      ],
+      "topics": ["bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/bitwise-and-of-numbers-range/",
       "hints": [],
@@ -1673,11 +1330,7 @@
       "slug": "happy-number",
       "title": "Happy Number",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "two-pointers", "math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/happy-number/",
       "hints": [],
@@ -1688,9 +1341,7 @@
       "slug": "remove-linked-list-elements",
       "title": "Remove Linked List Elements",
       "difficulty": "Easy",
-      "topics": [
-        "linked-lists"
-      ],
+      "topics": ["linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/remove-linked-list-elements/",
       "hints": [],
@@ -1701,10 +1352,7 @@
       "slug": "count-primes",
       "title": "Count Primes",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/count-primes/",
       "hints": [],
@@ -1715,9 +1363,7 @@
       "slug": "reverse-linked-list",
       "title": "Reverse Linked List",
       "difficulty": "Easy",
-      "topics": [
-        "linked-lists"
-      ],
+      "topics": ["linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/reverse-linked-list/",
       "hints": [],
@@ -1728,9 +1374,7 @@
       "slug": "course-schedule",
       "title": "Course Schedule",
       "difficulty": "Medium",
-      "topics": [
-        "graphs"
-      ],
+      "topics": ["graphs"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/course-schedule/",
       "hints": [],
@@ -1741,11 +1385,7 @@
       "slug": "implement-trie-prefix-tree",
       "title": "Implement Trie (Prefix Tree)",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "tries"
-      ],
+      "topics": ["arrays-hashing", "strings", "tries"],
       "primaryTopic": "tries",
       "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
       "hints": [],
@@ -1772,9 +1412,7 @@
       "slug": "course-schedule-ii",
       "title": "Course Schedule II",
       "difficulty": "Medium",
-      "topics": [
-        "graphs"
-      ],
+      "topics": ["graphs"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/course-schedule-ii/",
       "hints": [],
@@ -1785,11 +1423,7 @@
       "slug": "design-add-and-search-words-data-structure",
       "title": "Design Add and Search Words Data Structure",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "tries",
-        "graphs"
-      ],
+      "topics": ["strings", "tries", "graphs"],
       "primaryTopic": "tries",
       "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
       "hints": [],
@@ -1800,12 +1434,7 @@
       "slug": "word-search-ii",
       "title": "Word Search II",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "backtracking",
-        "tries"
-      ],
+      "topics": ["arrays-hashing", "strings", "backtracking", "tries"],
       "primaryTopic": "tries",
       "url": "https://leetcode.com/problems/word-search-ii/",
       "hints": [],
@@ -1816,10 +1445,7 @@
       "slug": "house-robber-ii",
       "title": "House Robber II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/house-robber-ii/",
       "hints": [],
@@ -1830,9 +1456,7 @@
       "slug": "shortest-palindrome",
       "title": "Shortest Palindrome",
       "difficulty": "Hard",
-      "topics": [
-        "strings"
-      ],
+      "topics": ["strings"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/shortest-palindrome/",
       "hints": [],
@@ -1843,10 +1467,7 @@
       "slug": "kth-largest-element-in-an-array",
       "title": "Kth Largest Element in an Array",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "heaps"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
       "hints": [],
@@ -1857,10 +1478,7 @@
       "slug": "combination-sum-iii",
       "title": "Combination Sum III",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "backtracking"
-      ],
+      "topics": ["arrays-hashing", "backtracking"],
       "primaryTopic": "backtracking",
       "url": "https://leetcode.com/problems/combination-sum-iii/",
       "hints": [],
@@ -1871,9 +1489,7 @@
       "slug": "contains-duplicate",
       "title": "Contains Duplicate",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing"
-      ],
+      "topics": ["arrays-hashing"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/contains-duplicate/",
       "hints": [],
@@ -1884,10 +1500,7 @@
       "slug": "contains-duplicate-ii",
       "title": "Contains Duplicate II",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "sliding-window"
-      ],
+      "topics": ["arrays-hashing", "sliding-window"],
       "primaryTopic": "sliding-window",
       "url": "https://leetcode.com/problems/contains-duplicate-ii/",
       "hints": [],
@@ -1898,11 +1511,7 @@
       "slug": "basic-calculator",
       "title": "Basic Calculator",
       "difficulty": "Hard",
-      "topics": [
-        "strings",
-        "stacks-queues",
-        "math"
-      ],
+      "topics": ["strings", "stacks-queues", "math"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/basic-calculator/",
       "hints": [],
@@ -1913,10 +1522,7 @@
       "slug": "invert-binary-tree",
       "title": "Invert Binary Tree",
       "difficulty": "Easy",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/invert-binary-tree/",
       "hints": [],
@@ -1927,10 +1533,7 @@
       "slug": "kth-smallest-element-in-a-bst",
       "title": "Kth Smallest Element in a BST",
       "difficulty": "Medium",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
       "hints": [],
@@ -1941,10 +1544,7 @@
       "slug": "power-of-two",
       "title": "Power of Two",
       "difficulty": "Easy",
-      "topics": [
-        "bits",
-        "math"
-      ],
+      "topics": ["bits", "math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/power-of-two/",
       "hints": [],
@@ -1955,11 +1555,7 @@
       "slug": "palindrome-linked-list",
       "title": "Palindrome Linked List",
       "difficulty": "Easy",
-      "topics": [
-        "two-pointers",
-        "stacks-queues",
-        "linked-lists"
-      ],
+      "topics": ["two-pointers", "stacks-queues", "linked-lists"],
       "primaryTopic": "linked-lists",
       "url": "https://leetcode.com/problems/palindrome-linked-list/",
       "hints": [],
@@ -1970,10 +1566,7 @@
       "slug": "lowest-common-ancestor-of-a-binary-tree",
       "title": "Lowest Common Ancestor of a Binary Tree",
       "difficulty": "Medium",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
       "hints": [],
@@ -1984,10 +1577,7 @@
       "slug": "product-of-array-except-self",
       "title": "Product of Array Except Self",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum"],
       "primaryTopic": "prefix-sum",
       "url": "https://leetcode.com/problems/product-of-array-except-self/",
       "hints": [],
@@ -1998,10 +1588,7 @@
       "slug": "search-a-2d-matrix-ii",
       "title": "Search a 2D Matrix II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
       "hints": [],
@@ -2012,10 +1599,7 @@
       "slug": "valid-anagram",
       "title": "Valid Anagram",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "strings"
-      ],
+      "topics": ["arrays-hashing", "strings"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/valid-anagram/",
       "hints": [],
@@ -2026,11 +1610,7 @@
       "slug": "shortest-word-distance-ii",
       "title": "Shortest Word Distance II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "two-pointers"
-      ],
+      "topics": ["arrays-hashing", "strings", "two-pointers"],
       "primaryTopic": "tries",
       "url": "https://leetcode.com/problems/shortest-word-distance-ii/",
       "hints": [],
@@ -2041,10 +1621,7 @@
       "slug": "shortest-word-distance-iii",
       "title": "Shortest Word Distance III",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings"
-      ],
+      "topics": ["arrays-hashing", "strings"],
       "primaryTopic": "tries",
       "url": "https://leetcode.com/problems/shortest-word-distance-iii/",
       "hints": [],
@@ -2055,12 +1632,7 @@
       "slug": "meeting-rooms-ii",
       "title": "Meeting Rooms II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers",
-        "prefix-sum",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "two-pointers", "prefix-sum", "heaps"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/meeting-rooms-ii/",
       "hints": [],
@@ -2071,10 +1643,7 @@
       "slug": "single-number-iii",
       "title": "Single Number III",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "bits"
-      ],
+      "topics": ["arrays-hashing", "bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/single-number-iii/",
       "hints": [],
@@ -2085,10 +1654,7 @@
       "slug": "graph-valid-tree",
       "title": "Graph Valid Tree",
       "difficulty": "Medium",
-      "topics": [
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["graphs", "union-find"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/graph-valid-tree/",
       "hints": [],
@@ -2099,12 +1665,7 @@
       "slug": "missing-number",
       "title": "Missing Number",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "binary-search",
-        "bits",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "binary-search", "bits", "math"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/missing-number/",
       "hints": [],
@@ -2115,9 +1676,7 @@
       "slug": "h-index",
       "title": "H-Index",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing"
-      ],
+      "topics": ["arrays-hashing"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/h-index/",
       "hints": [],
@@ -2128,11 +1687,7 @@
       "slug": "perfect-squares",
       "title": "Perfect Squares",
       "difficulty": "Medium",
-      "topics": [
-        "dp-fundamentals",
-        "graphs",
-        "math"
-      ],
+      "topics": ["dp-fundamentals", "graphs", "math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/perfect-squares/",
       "hints": [],
@@ -2143,10 +1698,7 @@
       "slug": "move-zeroes",
       "title": "Move Zeroes",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers"
-      ],
+      "topics": ["arrays-hashing", "two-pointers"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/move-zeroes/",
       "hints": [],
@@ -2157,12 +1709,7 @@
       "slug": "find-the-duplicate-number",
       "title": "Find the Duplicate Number",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "two-pointers",
-        "binary-search",
-        "bits"
-      ],
+      "topics": ["arrays-hashing", "two-pointers", "binary-search", "bits"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/find-the-duplicate-number/",
       "hints": [],
@@ -2173,10 +1720,7 @@
       "slug": "find-median-from-data-stream",
       "title": "Find Median from Data Stream",
       "difficulty": "Hard",
-      "topics": [
-        "two-pointers",
-        "heaps"
-      ],
+      "topics": ["two-pointers", "heaps"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/find-median-from-data-stream/",
       "hints": [],
@@ -2187,11 +1731,7 @@
       "slug": "serialize-and-deserialize-binary-tree",
       "title": "Serialize and Deserialize Binary Tree",
       "difficulty": "Hard",
-      "topics": [
-        "strings",
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["strings", "trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
       "hints": [],
@@ -2202,11 +1742,7 @@
       "slug": "longest-increasing-subsequence",
       "title": "Longest Increasing Subsequence",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "binary-search",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "binary-search", "dp-fundamentals"],
       "primaryTopic": "dp-advanced",
       "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
       "hints": [],
@@ -2217,10 +1753,7 @@
       "slug": "range-sum-query-immutable",
       "title": "Range Sum Query - Immutable",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum"],
       "primaryTopic": "prefix-sum",
       "url": "https://leetcode.com/problems/range-sum-query-immutable/",
       "hints": [],
@@ -2231,10 +1764,7 @@
       "slug": "range-sum-query-2d-immutable",
       "title": "Range Sum Query 2D - Immutable",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum"],
       "primaryTopic": "prefix-sum",
       "url": "https://leetcode.com/problems/range-sum-query-2d-immutable/",
       "hints": [],
@@ -2245,10 +1775,7 @@
       "slug": "number-of-islands-ii",
       "title": "Number of Islands II",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "union-find"
-      ],
+      "topics": ["arrays-hashing", "union-find"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/number-of-islands-ii/",
       "hints": [],
@@ -2259,10 +1786,7 @@
       "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
       "title": "Best Time to Buy and Sell Stock with Cooldown",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
       "hints": [],
@@ -2273,10 +1797,7 @@
       "slug": "burst-balloons",
       "title": "Burst Balloons",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "dp-advanced",
       "url": "https://leetcode.com/problems/burst-balloons/",
       "hints": [],
@@ -2287,10 +1808,7 @@
       "slug": "remove-duplicate-letters",
       "title": "Remove Duplicate Letters",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "stacks-queues"
-      ],
+      "topics": ["strings", "stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/remove-duplicate-letters/",
       "hints": [],
@@ -2301,11 +1819,7 @@
       "slug": "coin-change",
       "title": "Coin Change",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals",
-        "graphs"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals", "graphs"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/coin-change/",
       "hints": [],
@@ -2316,10 +1830,7 @@
       "slug": "number-of-connected-components-in-an-undirected-graph",
       "title": "Number of Connected Components in an Undirected Graph",
       "difficulty": "Medium",
-      "topics": [
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["graphs", "union-find"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
       "hints": [],
@@ -2330,10 +1841,7 @@
       "slug": "maximum-size-subarray-sum-equals-k",
       "title": "Maximum Size Subarray Sum Equals k",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum"],
       "primaryTopic": "prefix-sum",
       "url": "https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/",
       "hints": [],
@@ -2344,9 +1852,7 @@
       "slug": "power-of-three",
       "title": "Power of Three",
       "difficulty": "Easy",
-      "topics": [
-        "math"
-      ],
+      "topics": ["math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/power-of-three/",
       "hints": [],
@@ -2357,11 +1863,7 @@
       "slug": "house-robber-iii",
       "title": "House Robber III",
       "difficulty": "Medium",
-      "topics": [
-        "trees-bst",
-        "dp-fundamentals",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "dp-fundamentals", "graphs"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/house-robber-iii/",
       "hints": [],
@@ -2372,10 +1874,7 @@
       "slug": "counting-bits",
       "title": "Counting Bits",
       "difficulty": "Easy",
-      "topics": [
-        "dp-fundamentals",
-        "bits"
-      ],
+      "topics": ["dp-fundamentals", "bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/counting-bits/",
       "hints": [],
@@ -2386,11 +1885,7 @@
       "slug": "longest-substring-with-at-most-k-distinct-characters",
       "title": "Longest Substring with At Most K Distinct Characters",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "sliding-window"
-      ],
+      "topics": ["arrays-hashing", "strings", "sliding-window"],
       "primaryTopic": "sliding-window",
       "url": "https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/",
       "hints": [],
@@ -2401,10 +1896,7 @@
       "slug": "reverse-string",
       "title": "Reverse String",
       "difficulty": "Easy",
-      "topics": [
-        "strings",
-        "two-pointers"
-      ],
+      "topics": ["strings", "two-pointers"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/reverse-string/",
       "hints": [],
@@ -2415,10 +1907,7 @@
       "slug": "top-k-frequent-elements",
       "title": "Top K Frequent Elements",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "heaps"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/top-k-frequent-elements/",
       "hints": [],
@@ -2429,11 +1918,7 @@
       "slug": "design-twitter",
       "title": "Design Twitter",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "linked-lists",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "linked-lists", "heaps"],
       "primaryTopic": "misc-advanced",
       "url": "https://leetcode.com/problems/design-twitter/",
       "hints": [],
@@ -2444,10 +1929,7 @@
       "slug": "valid-perfect-square",
       "title": "Valid Perfect Square",
       "difficulty": "Easy",
-      "topics": [
-        "binary-search",
-        "math"
-      ],
+      "topics": ["binary-search", "math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/valid-perfect-square/",
       "hints": [],
@@ -2458,10 +1940,7 @@
       "slug": "range-addition",
       "title": "Range Addition",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/range-addition/",
       "hints": [],
@@ -2472,10 +1951,7 @@
       "slug": "sum-of-two-integers",
       "title": "Sum of Two Integers",
       "difficulty": "Medium",
-      "topics": [
-        "bits",
-        "math"
-      ],
+      "topics": ["bits", "math"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/sum-of-two-integers/",
       "hints": [],
@@ -2486,10 +1962,7 @@
       "slug": "find-k-pairs-with-smallest-sums",
       "title": "Find K Pairs with Smallest Sums",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "heaps"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/",
       "hints": [],
@@ -2500,9 +1973,7 @@
       "slug": "guess-number-higher-or-lower",
       "title": "Guess Number Higher or Lower",
       "difficulty": "Easy",
-      "topics": [
-        "binary-search"
-      ],
+      "topics": ["binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/guess-number-higher-or-lower/",
       "hints": [],
@@ -2513,11 +1984,7 @@
       "slug": "kth-smallest-element-in-a-sorted-matrix",
       "title": "Kth Smallest Element in a Sorted Matrix",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "binary-search",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "binary-search", "heaps"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
       "hints": [],
@@ -2528,11 +1995,7 @@
       "slug": "first-unique-character-in-a-string",
       "title": "First Unique Character in a String",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "stacks-queues"
-      ],
+      "topics": ["arrays-hashing", "strings", "stacks-queues"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
       "hints": [],
@@ -2543,11 +2006,7 @@
       "slug": "find-the-difference",
       "title": "Find the Difference",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "bits"
-      ],
+      "topics": ["arrays-hashing", "strings", "bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/find-the-difference/",
       "hints": [],
@@ -2558,10 +2017,7 @@
       "slug": "decode-string",
       "title": "Decode String",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "stacks-queues"
-      ],
+      "topics": ["strings", "stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/decode-string/",
       "hints": [],
@@ -2572,11 +2028,7 @@
       "slug": "longest-substring-with-at-least-k-repeating-characters",
       "title": "Longest Substring with At Least K Repeating Characters",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "sliding-window"
-      ],
+      "topics": ["arrays-hashing", "strings", "sliding-window"],
       "primaryTopic": "sliding-window",
       "url": "https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/",
       "hints": [],
@@ -2587,10 +2039,7 @@
       "slug": "integer-replacement",
       "title": "Integer Replacement",
       "difficulty": "Medium",
-      "topics": [
-        "dp-fundamentals",
-        "bits"
-      ],
+      "topics": ["dp-fundamentals", "bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/integer-replacement/",
       "hints": [],
@@ -2601,10 +2050,7 @@
       "slug": "add-strings",
       "title": "Add Strings",
       "difficulty": "Easy",
-      "topics": [
-        "strings",
-        "math"
-      ],
+      "topics": ["strings", "math"],
       "primaryTopic": "math",
       "url": "https://leetcode.com/problems/add-strings/",
       "hints": [],
@@ -2615,10 +2061,7 @@
       "slug": "partition-equal-subset-sum",
       "title": "Partition Equal Subset Sum",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
       "hints": [],
@@ -2629,10 +2072,7 @@
       "slug": "pacific-atlantic-water-flow",
       "title": "Pacific Atlantic Water Flow",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "graphs"
-      ],
+      "topics": ["arrays-hashing", "graphs"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
       "hints": [],
@@ -2643,11 +2083,7 @@
       "slug": "maximum-xor-of-two-numbers-in-an-array",
       "title": "Maximum XOR of Two Numbers in an Array",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "tries",
-        "bits"
-      ],
+      "topics": ["arrays-hashing", "tries", "bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
       "hints": [],
@@ -2658,11 +2094,7 @@
       "slug": "longest-repeating-character-replacement",
       "title": "Longest Repeating Character Replacement",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "sliding-window"
-      ],
+      "topics": ["arrays-hashing", "strings", "sliding-window"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
       "hints": [],
@@ -2673,10 +2105,7 @@
       "slug": "non-overlapping-intervals",
       "title": "Non-overlapping Intervals",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/non-overlapping-intervals/",
       "hints": [],
@@ -2687,10 +2116,7 @@
       "slug": "path-sum-iii",
       "title": "Path Sum III",
       "difficulty": "Medium",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/path-sum-iii/",
       "hints": [],
@@ -2701,11 +2127,7 @@
       "slug": "find-all-anagrams-in-a-string",
       "title": "Find All Anagrams in a String",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "sliding-window"
-      ],
+      "topics": ["arrays-hashing", "strings", "sliding-window"],
       "primaryTopic": "strings",
       "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
       "hints": [],
@@ -2716,11 +2138,7 @@
       "slug": "sort-characters-by-frequency",
       "title": "Sort Characters By Frequency",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "strings", "heaps"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/sort-characters-by-frequency/",
       "hints": [],
@@ -2731,10 +2149,7 @@
       "slug": "minimum-moves-to-equal-array-elements",
       "title": "Minimum Moves to Equal Array Elements",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "math"],
       "primaryTopic": "misc-advanced",
       "url": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements/",
       "hints": [],
@@ -2745,10 +2160,7 @@
       "slug": "lfu-cache",
       "title": "LFU Cache",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "linked-lists"
-      ],
+      "topics": ["arrays-hashing", "linked-lists"],
       "primaryTopic": "misc-advanced",
       "url": "https://leetcode.com/problems/lfu-cache/",
       "hints": [],
@@ -2759,9 +2171,7 @@
       "slug": "hamming-distance",
       "title": "Hamming Distance",
       "difficulty": "Easy",
-      "topics": [
-        "bits"
-      ],
+      "topics": ["bits"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/hamming-distance/",
       "hints": [],
@@ -2772,10 +2182,7 @@
       "slug": "minimum-moves-to-equal-array-elements-ii",
       "title": "Minimum Moves to Equal Array Elements II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "math"],
       "primaryTopic": "misc-advanced",
       "url": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/",
       "hints": [],
@@ -2786,11 +2193,7 @@
       "slug": "sliding-window-median",
       "title": "Sliding Window Median",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "sliding-window",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "sliding-window", "heaps"],
       "primaryTopic": "sliding-window",
       "url": "https://leetcode.com/problems/sliding-window-median/",
       "hints": [],
@@ -2801,11 +2204,7 @@
       "slug": "find-permutation",
       "title": "Find Permutation",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "stacks-queues"
-      ],
+      "topics": ["arrays-hashing", "strings", "stacks-queues"],
       "primaryTopic": "misc-advanced",
       "url": "https://leetcode.com/problems/find-permutation/",
       "hints": [],
@@ -2816,11 +2215,7 @@
       "slug": "predict-the-winner",
       "title": "Predict the Winner",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals", "math"],
       "primaryTopic": "dp-advanced",
       "url": "https://leetcode.com/problems/predict-the-winner/",
       "hints": [],
@@ -2831,11 +2226,7 @@
       "slug": "target-sum",
       "title": "Target Sum",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "backtracking",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "backtracking", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/target-sum/",
       "hints": [],
@@ -2846,10 +2237,7 @@
       "slug": "next-greater-element-i",
       "title": "Next Greater Element I",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "stacks-queues"
-      ],
+      "topics": ["arrays-hashing", "stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/next-greater-element-i/",
       "hints": [],
@@ -2860,10 +2248,7 @@
       "slug": "next-greater-element-ii",
       "title": "Next Greater Element II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "stacks-queues"
-      ],
+      "topics": ["arrays-hashing", "stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/next-greater-element-ii/",
       "hints": [],
@@ -2874,10 +2259,7 @@
       "slug": "relative-ranks",
       "title": "Relative Ranks",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "heaps"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/relative-ranks/",
       "hints": [],
@@ -2888,11 +2270,7 @@
       "slug": "continuous-subarray-sum",
       "title": "Continuous Subarray Sum",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum", "math"],
       "primaryTopic": "prefix-sum",
       "url": "https://leetcode.com/problems/continuous-subarray-sum/",
       "hints": [],
@@ -2903,10 +2281,7 @@
       "slug": "contiguous-array",
       "title": "Contiguous Array",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum"],
       "primaryTopic": "prefix-sum",
       "url": "https://leetcode.com/problems/contiguous-array/",
       "hints": [],
@@ -2917,10 +2292,7 @@
       "slug": "diameter-of-binary-tree",
       "title": "Diameter of Binary Tree",
       "difficulty": "Easy",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
       "hints": [],
@@ -2931,10 +2303,7 @@
       "slug": "number-of-provinces",
       "title": "Number of Provinces",
       "difficulty": "Medium",
-      "topics": [
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["graphs", "union-find"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/number-of-provinces/",
       "hints": [],
@@ -2945,10 +2314,7 @@
       "slug": "subarray-sum-equals-k",
       "title": "Subarray Sum Equals K",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
       "hints": [],
@@ -2959,12 +2325,7 @@
       "slug": "permutation-in-string",
       "title": "Permutation in String",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "two-pointers",
-        "sliding-window"
-      ],
+      "topics": ["arrays-hashing", "strings", "two-pointers", "sliding-window"],
       "primaryTopic": "sliding-window",
       "url": "https://leetcode.com/problems/permutation-in-string/",
       "hints": [],
@@ -2975,11 +2336,7 @@
       "slug": "design-in-memory-file-system",
       "title": "Design In-Memory File System",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "tries"
-      ],
+      "topics": ["arrays-hashing", "strings", "tries"],
       "primaryTopic": "misc-advanced",
       "url": "https://leetcode.com/problems/design-in-memory-file-system/",
       "hints": [],
@@ -2990,10 +2347,7 @@
       "slug": "task-scheduler",
       "title": "Task Scheduler",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "heaps"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/task-scheduler/",
       "hints": [],
@@ -3004,10 +2358,7 @@
       "slug": "maximum-average-subarray-i",
       "title": "Maximum Average Subarray I",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "sliding-window"
-      ],
+      "topics": ["arrays-hashing", "sliding-window"],
       "primaryTopic": "prefix-sum",
       "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
       "hints": [],
@@ -3018,10 +2369,7 @@
       "slug": "maximum-length-of-pair-chain",
       "title": "Maximum Length of Pair Chain",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/maximum-length-of-pair-chain/",
       "hints": [],
@@ -3032,11 +2380,7 @@
       "slug": "replace-words",
       "title": "Replace Words",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "tries"
-      ],
+      "topics": ["arrays-hashing", "strings", "tries"],
       "primaryTopic": "tries",
       "url": "https://leetcode.com/problems/replace-words/",
       "hints": [],
@@ -3064,10 +2408,7 @@
       "slug": "split-array-into-consecutive-subsequences",
       "title": "Split Array into Consecutive Subsequences",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "heaps"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/split-array-into-consecutive-subsequences/",
       "hints": [],
@@ -3078,10 +2419,7 @@
       "slug": "maximum-width-of-binary-tree",
       "title": "Maximum Width of Binary Tree",
       "difficulty": "Medium",
-      "topics": [
-        "trees-bst",
-        "graphs"
-      ],
+      "topics": ["trees-bst", "graphs"],
       "primaryTopic": "trees-bst",
       "url": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
       "hints": [],
@@ -3092,10 +2430,7 @@
       "slug": "kth-smallest-number-in-multiplication-table",
       "title": "Kth Smallest Number in Multiplication Table",
       "difficulty": "Hard",
-      "topics": [
-        "binary-search",
-        "math"
-      ],
+      "topics": ["binary-search", "math"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/kth-smallest-number-in-multiplication-table/",
       "hints": [],
@@ -3106,12 +2441,7 @@
       "slug": "implement-magic-dictionary",
       "title": "Implement Magic Dictionary",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "tries",
-        "graphs"
-      ],
+      "topics": ["arrays-hashing", "strings", "tries", "graphs"],
       "primaryTopic": "tries",
       "url": "https://leetcode.com/problems/implement-magic-dictionary/",
       "hints": [],
@@ -3122,11 +2452,7 @@
       "slug": "map-sum-pairs",
       "title": "Map Sum Pairs",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "tries"
-      ],
+      "topics": ["arrays-hashing", "strings", "tries"],
       "primaryTopic": "tries",
       "url": "https://leetcode.com/problems/map-sum-pairs/",
       "hints": [],
@@ -3137,10 +2463,7 @@
       "slug": "baseball-game",
       "title": "Baseball Game",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "stacks-queues"
-      ],
+      "topics": ["arrays-hashing", "stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/baseball-game/",
       "hints": [],
@@ -3151,10 +2474,7 @@
       "slug": "redundant-connection",
       "title": "Redundant Connection",
       "difficulty": "Medium",
-      "topics": [
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["graphs", "union-find"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/redundant-connection/",
       "hints": [],
@@ -3165,10 +2485,7 @@
       "slug": "redundant-connection-ii",
       "title": "Redundant Connection II",
       "difficulty": "Hard",
-      "topics": [
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["graphs", "union-find"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/redundant-connection-ii/",
       "hints": [],
@@ -3195,12 +2512,7 @@
       "slug": "top-k-frequent-words",
       "title": "Top K Frequent Words",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "heaps",
-        "tries"
-      ],
+      "topics": ["arrays-hashing", "strings", "heaps", "tries"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/top-k-frequent-words/",
       "hints": [],
@@ -3211,10 +2523,7 @@
       "slug": "kth-largest-element-in-a-stream",
       "title": "Kth Largest Element in a Stream",
       "difficulty": "Easy",
-      "topics": [
-        "trees-bst",
-        "heaps"
-      ],
+      "topics": ["trees-bst", "heaps"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
       "hints": [],
@@ -3225,10 +2534,7 @@
       "slug": "binary-search",
       "title": "Binary Search",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/binary-search/",
       "hints": [],
@@ -3271,11 +2577,7 @@
       "slug": "longest-word-in-dictionary",
       "title": "Longest Word in Dictionary",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "tries"
-      ],
+      "topics": ["arrays-hashing", "strings", "tries"],
       "primaryTopic": "tries",
       "url": "https://leetcode.com/problems/longest-word-in-dictionary/",
       "hints": [],
@@ -3286,12 +2588,7 @@
       "slug": "accounts-merge",
       "title": "Accounts Merge",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["arrays-hashing", "strings", "graphs", "union-find"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/accounts-merge/",
       "hints": [],
@@ -3302,10 +2599,7 @@
       "slug": "find-pivot-index",
       "title": "Find Pivot Index",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/find-pivot-index/",
       "hints": [],
@@ -3316,11 +2610,7 @@
       "slug": "my-calendar-ii",
       "title": "My Calendar II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum", "binary-search"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/my-calendar-ii/",
       "hints": [],
@@ -3331,10 +2621,7 @@
       "slug": "daily-temperatures",
       "title": "Daily Temperatures",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "stacks-queues"
-      ],
+      "topics": ["arrays-hashing", "stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/daily-temperatures/",
       "hints": [],
@@ -3345,10 +2632,7 @@
       "slug": "network-delay-time",
       "title": "Network Delay Time",
       "difficulty": "Medium",
-      "topics": [
-        "heaps",
-        "graphs"
-      ],
+      "topics": ["heaps", "graphs"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/network-delay-time/",
       "hints": [],
@@ -3359,10 +2643,7 @@
       "slug": "min-cost-climbing-stairs",
       "title": "Min Cost Climbing Stairs",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
       "hints": [],
@@ -3373,10 +2654,7 @@
       "slug": "couples-holding-hands",
       "title": "Couples Holding Hands",
       "difficulty": "Hard",
-      "topics": [
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["graphs", "union-find"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/couples-holding-hands/",
       "hints": [],
@@ -3387,11 +2665,7 @@
       "slug": "reorganize-string",
       "title": "Reorganize String",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "strings",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "strings", "heaps"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/reorganize-string/",
       "hints": [],
@@ -3402,10 +2676,7 @@
       "slug": "is-graph-bipartite",
       "title": "Is Graph Bipartite?",
       "difficulty": "Medium",
-      "topics": [
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["graphs", "union-find"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/is-graph-bipartite/",
       "hints": [],
@@ -3416,11 +2687,7 @@
       "slug": "cheapest-flights-within-k-stops",
       "title": "Cheapest Flights Within K Stops",
       "difficulty": "Medium",
-      "topics": [
-        "heaps",
-        "dp-fundamentals",
-        "graphs"
-      ],
+      "topics": ["heaps", "dp-fundamentals", "graphs"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
       "hints": [],
@@ -3431,10 +2698,7 @@
       "slug": "most-common-word",
       "title": "Most Common Word",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing",
-        "strings"
-      ],
+      "topics": ["arrays-hashing", "strings"],
       "primaryTopic": "tries",
       "url": "https://leetcode.com/problems/most-common-word/",
       "hints": [],
@@ -3445,10 +2709,7 @@
       "slug": "peak-index-in-a-mountain-array",
       "title": "Peak Index in a Mountain Array",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
       "hints": [],
@@ -3459,10 +2720,7 @@
       "slug": "car-fleet",
       "title": "Car Fleet",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "stacks-queues"
-      ],
+      "topics": ["arrays-hashing", "stacks-queues"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/car-fleet/",
       "hints": [],
@@ -3473,10 +2731,7 @@
       "slug": "minimum-cost-to-hire-k-workers",
       "title": "Minimum Cost to Hire K Workers",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "heaps"
-      ],
+      "topics": ["arrays-hashing", "heaps"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/minimum-cost-to-hire-k-workers/",
       "hints": [],
@@ -3487,10 +2742,7 @@
       "slug": "koko-eating-bananas",
       "title": "Koko Eating Bananas",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/koko-eating-bananas/",
       "hints": [],
@@ -3501,11 +2753,7 @@
       "slug": "stone-game",
       "title": "Stone Game",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals", "math"],
       "primaryTopic": "dp-advanced",
       "url": "https://leetcode.com/problems/stone-game/",
       "hints": [],
@@ -3516,10 +2764,7 @@
       "slug": "possible-bipartition",
       "title": "Possible Bipartition",
       "difficulty": "Medium",
-      "topics": [
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["graphs", "union-find"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/possible-bipartition/",
       "hints": [],
@@ -3530,9 +2775,7 @@
       "slug": "online-stock-span",
       "title": "Online Stock Span",
       "difficulty": "Medium",
-      "topics": [
-        "stacks-queues"
-      ],
+      "topics": ["stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/online-stock-span/",
       "hints": [],
@@ -3543,10 +2786,7 @@
       "slug": "fruit-into-baskets",
       "title": "Fruit Into Baskets",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "sliding-window"
-      ],
+      "topics": ["arrays-hashing", "sliding-window"],
       "primaryTopic": "sliding-window",
       "url": "https://leetcode.com/problems/fruit-into-baskets/",
       "hints": [],
@@ -3557,11 +2797,7 @@
       "slug": "most-stones-removed-with-same-row-or-column",
       "title": "Most Stones Removed with Same Row or Column",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["arrays-hashing", "graphs", "union-find"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
       "hints": [],
@@ -3572,11 +2808,7 @@
       "slug": "largest-component-size-by-common-factor",
       "title": "Largest Component Size by Common Factor",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "union-find",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "union-find", "math"],
       "primaryTopic": "union-find",
       "url": "https://leetcode.com/problems/largest-component-size-by-common-factor/",
       "hints": [],
@@ -3587,11 +2819,7 @@
       "slug": "longest-turbulent-subarray",
       "title": "Longest Turbulent Subarray",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "sliding-window",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "sliding-window", "dp-fundamentals"],
       "primaryTopic": "arrays-hashing",
       "url": "https://leetcode.com/problems/longest-turbulent-subarray/",
       "hints": [],
@@ -3602,10 +2830,7 @@
       "slug": "rotting-oranges",
       "title": "Rotting Oranges",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "graphs"
-      ],
+      "topics": ["arrays-hashing", "graphs"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/rotting-oranges/",
       "hints": [],
@@ -3632,10 +2857,7 @@
       "slug": "capacity-to-ship-packages-within-d-days",
       "title": "Capacity To Ship Packages Within D Days",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
       "hints": [],
@@ -3662,10 +2884,7 @@
       "slug": "shortest-path-in-binary-matrix",
       "title": "Shortest Path in Binary Matrix",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "graphs"
-      ],
+      "topics": ["arrays-hashing", "graphs"],
       "primaryTopic": "graphs",
       "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
       "hints": [],
@@ -3676,10 +2895,7 @@
       "slug": "find-in-mountain-array",
       "title": "Find in Mountain Array",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "binary-search",
       "url": "https://leetcode.com/problems/find-in-mountain-array/",
       "hints": [],
@@ -3690,10 +2906,7 @@
       "slug": "largest-1-bordered-square",
       "title": "Largest 1-Bordered Square",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "dp-fundamentals"
-      ],
+      "topics": ["arrays-hashing", "dp-fundamentals"],
       "primaryTopic": "prefix-sum",
       "url": "https://leetcode.com/problems/largest-1-bordered-square/",
       "hints": [],
@@ -3704,12 +2917,7 @@
       "slug": "stone-game-ii",
       "title": "Stone Game II",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "prefix-sum",
-        "dp-fundamentals",
-        "math"
-      ],
+      "topics": ["arrays-hashing", "prefix-sum", "dp-fundamentals", "math"],
       "primaryTopic": "dp-advanced",
       "url": "https://leetcode.com/problems/stone-game-ii/",
       "hints": [],
@@ -3720,10 +2928,7 @@
       "slug": "longest-common-subsequence",
       "title": "Longest Common Subsequence",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "dp-fundamentals"],
       "primaryTopic": "dp-fundamentals",
       "url": "https://leetcode.com/problems/longest-common-subsequence/",
       "hints": [],
@@ -3734,9 +2939,7 @@
       "slug": "minimum-absolute-difference",
       "title": "Minimum Absolute Difference",
       "difficulty": "Easy",
-      "topics": [
-        "arrays-hashing"
-      ],
+      "topics": ["arrays-hashing"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/minimum-absolute-difference/",
       "hints": [],
@@ -3747,10 +2950,7 @@
       "slug": "divide-chocolate",
       "title": "Divide Chocolate",
       "difficulty": "Hard",
-      "topics": [
-        "arrays-hashing",
-        "binary-search"
-      ],
+      "topics": ["arrays-hashing", "binary-search"],
       "primaryTopic": "intervals",
       "url": "https://leetcode.com/problems/divide-chocolate/",
       "hints": [],
@@ -3761,9 +2961,7 @@
       "slug": "maximum-69-number",
       "title": "Maximum 69 Number",
       "difficulty": "Easy",
-      "topics": [
-        "math"
-      ],
+      "topics": ["math"],
       "primaryTopic": "two-pointers",
       "url": "https://leetcode.com/problems/maximum-69-number/",
       "hints": [],
@@ -3774,11 +2972,7 @@
       "slug": "maximum-points-you-can-obtain-from-cards",
       "title": "Maximum Points You Can Obtain from Cards",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "sliding-window",
-        "prefix-sum"
-      ],
+      "topics": ["arrays-hashing", "sliding-window", "prefix-sum"],
       "primaryTopic": "sliding-window",
       "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
       "hints": [],
@@ -3789,11 +2983,7 @@
       "slug": "design-browser-history",
       "title": "Design Browser History",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "stacks-queues",
-        "linked-lists"
-      ],
+      "topics": ["arrays-hashing", "stacks-queues", "linked-lists"],
       "primaryTopic": "misc-advanced",
       "url": "https://leetcode.com/problems/design-browser-history/",
       "hints": [],
@@ -3804,9 +2994,7 @@
       "slug": "count-odd-numbers-in-an-interval-range",
       "title": "Count Odd Numbers in an Interval Range",
       "difficulty": "Easy",
-      "topics": [
-        "math"
-      ],
+      "topics": ["math"],
       "primaryTopic": "bits",
       "url": "https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/",
       "hints": [],
@@ -3817,11 +3005,7 @@
       "slug": "min-cost-to-connect-all-points",
       "title": "Min Cost to Connect All Points",
       "difficulty": "Medium",
-      "topics": [
-        "arrays-hashing",
-        "graphs",
-        "union-find"
-      ],
+      "topics": ["arrays-hashing", "graphs", "union-find"],
       "primaryTopic": "heaps",
       "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
       "hints": [],
@@ -3832,10 +3016,7 @@
       "slug": "maximum-nesting-depth-of-the-parentheses",
       "title": "Maximum Nesting Depth of the Parentheses",
       "difficulty": "Easy",
-      "topics": [
-        "strings",
-        "stacks-queues"
-      ],
+      "topics": ["strings", "stacks-queues"],
       "primaryTopic": "stacks-queues",
       "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
       "hints": [],
@@ -3846,10 +3027,7 @@
       "slug": "maximum-repeating-substring",
       "title": "Maximum Repeating Substring",
       "difficulty": "Easy",
-      "topics": [
-        "strings",
-        "dp-fundamentals"
-      ],
+      "topics": ["strings", "dp-fundamentals"],
       "primaryTopic": "sliding-window",
       "url": "https://leetcode.com/problems/maximum-repeating-substring/",
       "hints": [],
@@ -3860,10 +3038,7 @@
       "slug": "count-number-of-homogenous-substrings",
       "title": "Count Number of Homogenous Substrings",
       "difficulty": "Medium",
-      "topics": [
-        "strings",
-        "math"
-      ],
+      "topics": ["strings", "math"],
       "primaryTopic": "prefix-sum",
       "url": "https://leetcode.com/problems/count-number-of-homogenous-substrings/",
       "hints": [],
@@ -3874,11 +3049,7 @@
       "slug": "design-a-text-editor",
       "title": "Design a Text Editor",
       "difficulty": "Hard",
-      "topics": [
-        "strings",
-        "stacks-queues",
-        "linked-lists"
-      ],
+      "topics": ["strings", "stacks-queues", "linked-lists"],
       "primaryTopic": "misc-advanced",
       "url": "https://leetcode.com/problems/design-a-text-editor/",
       "hints": [],

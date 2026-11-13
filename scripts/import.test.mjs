@@ -36,20 +36,24 @@ describe("resolvePrimaryTopic", () => {
   it("lets the per-problem override win, even against the canonical order", () => {
     // array → arrays-hashing (1) would otherwise win; the override forces DP.
     expect(
-      resolvePrimaryTopic(["array", "dynamic-programming"], topics, "dp-fundamentals"),
+      resolvePrimaryTopic(
+        ["array", "dynamic-programming"],
+        topics,
+        "dp-fundamentals",
+      ),
     ).toBe("dp-fundamentals");
   });
 
   it("rejects an override that is not a known topic id", () => {
-    expect(() =>
-      resolvePrimaryTopic(["array"], topics, "nope"),
-    ).toThrow(/not a known topic/);
+    expect(() => resolvePrimaryTopic(["array"], topics, "nope")).toThrow(
+      /not a known topic/,
+    );
   });
 
   it("falls back to the misc bucket when no tag maps to our taxonomy", () => {
-    expect(
-      resolvePrimaryTopic(["some-unknown-tag"], topics, null),
-    ).toBe(FALLBACK_TOPIC);
+    expect(resolvePrimaryTopic(["some-unknown-tag"], topics, null)).toBe(
+      FALLBACK_TOPIC,
+    );
   });
 
   it("falls back even with an empty tag list", () => {
@@ -67,7 +71,10 @@ describe("mapTopics", () => {
 
   it("returns mapped topics in canonical order, unmapped tags dropped", () => {
     expect(
-      mapTopics(["dynamic-programming", "bogus", "array", "sliding-window"], topics),
+      mapTopics(
+        ["dynamic-programming", "bogus", "array", "sliding-window"],
+        topics,
+      ),
     ).toEqual(["arrays-hashing", "sliding-window", "dp-fundamentals"]);
   });
 
@@ -79,10 +86,7 @@ describe("mapTopics", () => {
 describe("buildContent", () => {
   const curated = {
     topics,
-    problems: [
-      { slug: "b", primaryTopic: "dp-fundamentals" },
-      { slug: "a" },
-    ],
+    problems: [{ slug: "b", primaryTopic: "dp-fundamentals" }, { slug: "a" }],
   };
   const fetched = {
     a: {
@@ -148,7 +152,8 @@ describe("runImport (fixture mode)", () => {
     const curatedPath = join(ROOT, "content", "curated.json");
     // Drive the expected size from the curated file itself, so the test keeps
     // passing as the library grows (SPEC §5.1: the core grows per-topic over time).
-    const curatedLen = JSON.parse(readFileSync(curatedPath, "utf8")).problems.length;
+    const curatedLen = JSON.parse(readFileSync(curatedPath, "utf8")).problems
+      .length;
     const outPath = join(outDir(), "content.json");
     const doc = await runImport({
       fixture: true,
