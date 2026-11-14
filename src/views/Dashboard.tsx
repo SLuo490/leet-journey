@@ -15,7 +15,7 @@ import {
   routeNodes,
 } from "../lib/plan";
 import { computeReviewQueue } from "../lib/review";
-import { todayISO } from "../lib/dates";
+import { formatMonthYear, todayISO } from "../lib/dates";
 import { useApp } from "../state/AppDataContext";
 import RouteMap from "../components/RouteMap";
 
@@ -51,13 +51,6 @@ const QUALITY_LABEL: Record<SolveQuality, string> = {
   hints: "with hints",
   solution: "via solution",
 };
-
-function formatDate(iso: string): string {
-  const date = new Date(`${iso}T00:00:00`);
-  return Number.isNaN(date.getTime())
-    ? iso
-    : date.toLocaleDateString("en", { month: "short", year: "numeric" });
-}
 
 export default function Dashboard() {
   const { data, content } = useApp();
@@ -106,8 +99,8 @@ export default function Dashboard() {
         <div className="banner">
           <span>
             Your pace has slipped — you're now projected to finish{" "}
-            {formatDate(projection.projectedCompletion)} (planned{" "}
-            {formatDate(plan.projectedCompletion)}).
+            {formatMonthYear(projection.projectedCompletion)} (planned{" "}
+            {formatMonthYear(plan.projectedCompletion)}).
           </span>
           <button onClick={() => navigate("/settings")}>
             Re-pace your journey
@@ -160,7 +153,7 @@ export default function Dashboard() {
 
           <div className="stat">
             <span className="stat-value stat-value--date">
-              {formatDate(projection.projectedCompletion)}
+              {formatMonthYear(projection.projectedCompletion)}
             </span>
             <span className="stat-label">projected finish</span>
           </div>

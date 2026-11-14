@@ -133,8 +133,17 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
           repace: true,
           progress: data.progress,
         });
-        // All ProgressRecords are preserved and re-joined by ID (SPEC §6.3).
-        mutate((current) => ({ ...current, plan: result.plan }));
+        // All ProgressRecords are preserved and re-joined by ID (SPEC §6.3) —
+        // and so is the journey's identity: re-pace keeps the original id and
+        // start date, so "since" doesn't reset to the re-pace day.
+        mutate((current) => ({
+          ...current,
+          plan: {
+            ...result.plan,
+            id: current.plan?.id ?? result.plan.id,
+            createdAt: current.plan?.createdAt ?? result.plan.createdAt,
+          },
+        }));
         return result;
       },
       start(id) {
