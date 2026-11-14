@@ -983,16 +983,60 @@ legend {
 }
 
 /* -------------------------------------------------------------- settings -- */
+/* Ordered by consequence: re-pace leads with the only accent, backup and
+   review cap are quiet peers, content is a ruled footer. Feedback lives in
+   the section whose action produced it. */
+
+.settings-subhead {
+  margin: 0 0 1.5rem;
+  color: var(--ink-2);
+}
+
+.status-strip--settings {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr);
+  margin-top: 0;
+  margin-bottom: 2.5rem;
+  padding-top: 1.25rem;
+  /* Intentional, not inherited from .status-strip: rules the strip off from
+     the subhead above it. */
+  border-top: 1px solid var(--line);
+}
+
+.panel--repace {
+  border-left: 3px solid var(--route);
+}
+
+.repace-preview {
+  margin: 16px 0 14px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+
+.settings-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.settings-duo .panel {
+  margin: 0;
+}
+
+/* Scoped: the unqualified rule leaked into Onboarding's inline label hints. */
+.settings .hint {
+  margin: -2px 0 14px;
+  font-size: 13px;
+  color: var(--ink-3);
+}
 
 .form-message {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 12px 18px;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  margin-bottom: 2rem;
+  margin: 14px 0 0;
+  font-size: 14.5px;
+  animation: message-in 160ms ease-out;
 }
 
 .form-message::before {
@@ -1002,6 +1046,27 @@ legend {
   flex: none;
   border-radius: 50%;
   background: var(--route);
+}
+
+.form-message--error {
+  color: var(--medium);
+}
+
+.form-message--error::before {
+  background: var(--medium);
+}
+
+@keyframes message-in {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+}
+
+.settings-content {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
 }
 
 /* -------------------------------------------------------------- loading -- */
@@ -1025,6 +1090,14 @@ legend {
 
   .status-strip .stat--quality {
     grid-column: 1 / -1;
+  }
+
+  .status-strip--settings .stat:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .settings-duo {
+    grid-template-columns: 1fr;
   }
 
   .onboard-grid {
@@ -1068,5 +1141,9 @@ legend {
 
   button:active {
     transform: none;
+  }
+
+  .form-message {
+    animation: none;
   }
 }
