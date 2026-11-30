@@ -68,7 +68,7 @@ function Shell() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/leet-journey">
       <AppDataProvider>
         <Shell />
       </AppDataProvider>
